@@ -41,6 +41,38 @@ function renderCard(item, cat, idx) {
   `;
 }
 
+function attachHoverCycle(hoverEl, imgEl, images, getStartIndex) {
+  if (!hoverEl || !imgEl || !images || images.length <= 1) return;
+  let timer = null;
+  let idx = 0;
+  hoverEl.addEventListener("mouseenter", () => {
+    idx = typeof getStartIndex === "function" ? getStartIndex() : 0;
+    timer = setInterval(() => {
+      idx = (idx + 1) % images.length;
+      imgEl.src = images[idx];
+    }, 700);
+  });
+  hoverEl.addEventListener("mouseleave", () => {
+    if (timer) clearInterval(timer);
+    timer = null;
+    const resetIdx = typeof getStartIndex === "function" ? getStartIndex() : 0;
+    imgEl.src = images[resetIdx];
+  });
+}
+
+function attachGridHoverCycles(grid, itemsList) {
+  const cards = grid.querySelectorAll(".card");
+  cards.forEach((card, i) => {
+    const entry = itemsList[i];
+    if (!entry) return;
+    const item = entry.item || entry;
+    const images = (item.imagenes || []).filter(Boolean);
+    const thumbEl = card.querySelector(".thumb");
+    const imgEl = card.querySelector(".thumb img");
+    attachHoverCycle(thumbEl, imgEl, images);
+  });
+}
+
 async function loadCategory(cat) {
   try {
     const res = await fetch(cat.file + "?v=" + Date.now());
@@ -75,6 +107,7 @@ async function initStore() {
       return;
     }
     grid.innerHTML = items.map((item, idx) => renderCard(item, active, idx)).join("");
+    attachGridHoverCycles(grid, items);
   }
 
   tabs.querySelectorAll("button").forEach((btn) => {
@@ -107,7 +140,9 @@ async function initHomePreview() {
     const db = b.item.fecha_subida ? new Date(b.item.fecha_subida).getTime() : 0;
     return db - da;
   });
-  grid.innerHTML = all.slice(0, 4).map(({ item, cat, idx }) => renderCard(item, cat, idx)).join("");
+  const featured = all.slice(0, 4);
+  grid.innerHTML = featured.map(({ item, cat, idx }) => renderCard(item, cat, idx)).join("");
+  attachGridHoverCycles(grid, featured);
 }
 
 async function initAboutPage() {
@@ -251,18 +286,24 @@ async function initProductoPage() {
     mainImg.alt = item.titulo || "";
   }
 
+  let activeIndex = 0;
+
   if (imagenes.length > 1 && miniaturas) {
     miniaturas.innerHTML = imagenes
       .map((src, i) => `<button type="button" class="miniatura${i === 0 ? " active" : ""}" data-src="${escapeHtml(src)}"><img src="${escapeHtml(src)}" alt=""></button>`)
       .join("");
-    miniaturas.querySelectorAll(".miniatura").forEach((btn) => {
+    miniaturas.querySelectorAll(".miniatura").forEach((btn, i) => {
       btn.addEventListener("click", () => {
+        activeIndex = i;
         mainImg.src = btn.dataset.src;
         miniaturas.querySelectorAll(".miniatura").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
       });
     });
   }
+
+  const fotoPrincipal = document.querySelector(".producto-foto-principal");
+  attachHoverCycle(fotoPrincipal, mainImg, imagenes, () => activeIndex);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
