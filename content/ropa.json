@@ -70,7 +70,7 @@
         "/assets/img/uploads/vestido-cinturones-cd.-cerca-cinturones.png",
         "/assets/img/uploads/vestido-cinturones-cd.-etiqueta.png"
       ],
-      "fecha_subida": "2026-11-29T19:23:17.444Z"
+      "fecha_subida": "2026-11-29T19:27:10.833Z"
     },
     {
       "disponible": true,
@@ -84,7 +84,32 @@
         "/assets/img/uploads/vestido-perforado-bv-de-lado.png",
         "/assets/img/uploads/vestido-perforado-bv-detras.png"
       ],
-      "fecha_subida": "2026-11-29T19:23:17.444Z"
+      "fecha_subida": "2026-11-29T19:27:10.833Z"
+    },
+    {
+      "disponible": true,
+      "marca": "Bottega Veneta",
+      "titulo": "Vestido escote drapeado",
+      "descripcion": "Elegante vestido negro de Bottega Veneta, confeccionado en Italia, con un diseño sofisticado y atemporal.\n\nPresenta un favorecedor escote en V con drapeado que converge en el centro del pecho, creando un efecto estructurado muy especial. Su silueta entallada realza la figura, con mangas largas que incorporan pequeñas cremalleras en los puños y cierre de cremallera en la espalda.\n\nSu tejido negro de acabado mate y su corte depurado lo convierten en una pieza ideal para ocasiones especiales, cenas o eventos.\n\nEstado: Prenda vintage de segunda mano. Presenta algunas pequeñas manchas y marcas de uso visibles en las fotografías, especialmente en la zona delantera. Se muestran para reflejar fielmente su estado.\n\nMedidas aproximadas (tomadas en plano):\n- Hombros: 47 cm\n- Axila a axila: 40 cm\n- Cintura: 35 cm\n- Cadera: 39 cm\n- Largo total: 106 cm\n\n",
+      "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/bottega-veneta/vestidos-bottega-veneta-de-viscosa-negro-74393952.shtml",
+      "imagenes": [
+        "/assets/img/uploads/vestido-negro-bv-delante.png",
+        "/assets/img/uploads/vestido-negro-bv-cerca.png",
+        "/assets/img/uploads/vestido-negro-bv-detras.png",
+        "/assets/img/uploads/vestido-negro-bv-cerca-detras.png",
+        "/assets/img/uploads/vestido-negro-bv-cerca-delante.png",
+        "/assets/img/uploads/vestido-negro-bv-manga.png",
+        "/assets/img/uploads/vestido-negro-bv-etiqueta.png"
+      ],
+      "fecha_subida": "2026-11-29T19:27:10.833Z"
+    },
+    {
+      "disponible": true,
+      "fecha_subida": "2026-11-29T19:27:10.833Z"
+    },
+    {
+      "disponible": true,
+      "fecha_subida": "2026-11-29T19:27:10.833Z"
     }
   ]
 }
