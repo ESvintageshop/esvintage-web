@@ -44,13 +44,19 @@ function renderCard(item, cat, idx) {
 function attachHoverCycle(hoverEl, imgEl, images, getStartIndex) {
   if (!hoverEl || !imgEl || !images || images.length <= 1) return;
   let timer = null;
-  let idx = 0;
   hoverEl.addEventListener("mouseenter", () => {
-    idx = typeof getStartIndex === "function" ? getStartIndex() : 0;
+    const start = typeof getStartIndex === "function" ? getStartIndex() : 0;
+    let step = 0;
     timer = setInterval(() => {
-      idx = (idx + 1) % images.length;
-      imgEl.src = images[idx];
-    }, 700);
+      step++;
+      if (step >= images.length) {
+        imgEl.src = images[start];
+        clearInterval(timer);
+        timer = null;
+        return;
+      }
+      imgEl.src = images[(start + step) % images.length];
+    }, 1100);
   });
   hoverEl.addEventListener("mouseleave", () => {
     if (timer) clearInterval(timer);
