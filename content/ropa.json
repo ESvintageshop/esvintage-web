@@ -1,3 +1,17 @@
 {
-  "items": []
+  "items": [
+    {
+      "disponible": true,
+      "marca": "SYBILLA",
+      "titulo": "Two-Tone Midi Dress",
+      "descripcion": "Elegante vestido de Sybilla, con un diseño geométrico muy especial que combina el negro con detalles en color crema.\n\nPresenta un favorecedor escote en V, tirantes anchos y una silueta entallada que realza la figura. Los paneles curvos en contraste crean un efecto visual que estiliza la cintura y alarga la silueta.\n\nSu largo midi y su diseño atemporal lo convierten en una pieza única, ideal tanto para ocasiones especiales como para looks sofisticados.\n\nMedidas aproximadas (prenda en plano):\n- Pecho: 40 cm\n- De axila a axila: 41 cm\n- Cintura: 37 cm\n- Largo total: 121 cm\n\nEstado: Prenda vintage de segunda mano. Presenta ligeras marcas visibles en algunas zonas del tejido crema, propias del uso y del paso del tiempo. Se recomienda revisar las fotografías para apreciar su estado.\n\nUna pieza especial de diseño, con mucha personalidad y el carácter único de la moda vintage.",
+      "imagenes": [
+        "/assets/img/uploads/vestido-sybilla-delante.png",
+        "/assets/img/uploads/vestido-sybilla-cerca.png",
+        "/assets/img/uploads/vestido-sybilla-detras.png"
+      ],
+      "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/sybilla/vestidos-sybilla-de-lana-negro-74386577.shtml",
+      "fecha_subida": "2026-11-29T17:31:36.666Z"
+    }
+  ]
 }
