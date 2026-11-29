@@ -70,7 +70,7 @@
         "/assets/img/uploads/vestido-cinturones-cd.-cerca-cinturones.png",
         "/assets/img/uploads/vestido-cinturones-cd.-etiqueta.png"
       ],
-      "fecha_subida": "2026-11-29T19:27:10.833Z"
+      "fecha_subida": "2026-11-29T19:31:39.463Z"
     },
     {
       "disponible": true,
@@ -84,7 +84,7 @@
         "/assets/img/uploads/vestido-perforado-bv-de-lado.png",
         "/assets/img/uploads/vestido-perforado-bv-detras.png"
       ],
-      "fecha_subida": "2026-11-29T19:27:10.833Z"
+      "fecha_subida": "2026-11-29T19:31:39.464Z"
     },
     {
       "disponible": true,
@@ -101,15 +101,30 @@
         "/assets/img/uploads/vestido-negro-bv-manga.png",
         "/assets/img/uploads/vestido-negro-bv-etiqueta.png"
       ],
-      "fecha_subida": "2026-11-29T19:27:10.833Z"
+      "fecha_subida": "2026-11-29T19:31:39.464Z"
     },
     {
       "disponible": true,
-      "fecha_subida": "2026-11-29T19:27:10.833Z"
+      "marca": "Ralph Lauren Collection",
+      "titulo": "Blusa negra satinada",
+      "descripcion": "Blusa negra satinada Ralph Lauren Collection\n\nElegante blusa vintage de Ralph Lauren Collection en color negro, confeccionada en un tejido satinado de acabado brillante y tacto suave.\n\nPresenta un diseño de corte amplio y fluido en la parte superior, ligeramente ajustado en la cintura, creando una silueta femenina y sofisticada. Destaca por su escote barco, sus mangas largas con efecto doble capa y sus cremalleras en los puños, que permiten abrirlos para conseguir un acabado más ancho y original.\n\nSu tejido satinado aporta movimiento y un brillo sutil que la convierte en una pieza especial, perfecta tanto para ocasiones elegantes como para combinar con prendas más informales.",
+      "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/tops/ralph-lauren-collection/partes-de-arriba-ralph-lauren-collection-de-seda-negro-74391827.shtml",
+      "imagenes": [
+        "/assets/img/uploads/blusa-negra-rl-delante.png",
+        "/assets/img/uploads/blusa-negra-rl-etiqueta.png",
+        "/assets/img/uploads/blusa-negra-rl-lateral.png",
+        "/assets/img/uploads/blusa-negra-rl-detalles-lateral.png",
+        "/assets/img/uploads/blusa-negra-rl-mangas.png"
+      ],
+      "fecha_subida": "2026-11-29T19:31:39.464Z"
     },
     {
       "disponible": true,
-      "fecha_subida": "2026-11-29T19:27:10.833Z"
+      "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/monos/sybilla/monos-sybilla-de-viscosa-negro-74392355.shtml",
+      "titulo": "Mono negro ",
+      "marca": "SYBILLA",
+      "descripcion": "Mono largo negro de Sybilla, con un diseño elegante y minimalista. Presenta escote redondo, tirantes anchos y un cuerpo entallado que estiliza la figura, con costuras que definen la cintura y una parte inferior de pernera larga y caída fluida. Cuenta con cierre de cremallera en la espalda.\n\nUna pieza atemporal y versátil, ideal tanto para ocasiones especiales como para looks más sofisticados.\n\nEstado: Prenda de segunda mano que presenta algunas manchas y marcas de uso, especialmente visibles en la zona de las axilas. Estos defectos se muestran en las fotografías y se han tenido en cuenta en su estado de conservación.\n\nMedidas aproximadas (en plano):\n\n- Axila a axila: 40 cm\n- Cintura: 35 cm\n- Largo total: 131 cm\n",
+      "fecha_subida": "2026-11-29T19:31:39.464Z"
     }
   ]
 }
