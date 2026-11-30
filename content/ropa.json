@@ -4,6 +4,7 @@
       "disponible": true,
       "marca": "SYBILLA",
       "titulo": "Two-Tone Midi Dress",
+      "tipo": "Vestido",
       "descripcion": "Elegante vestido de Sybilla, con un diseño geométrico muy especial que combina el negro con detalles en color crema.\n\nPresenta un favorecedor escote en V, tirantes anchos y una silueta entallada que realza la figura. Los paneles curvos en contraste crean un efecto visual que estiliza la cintura y alarga la silueta.\n\nSu largo midi y su diseño atemporal lo convierten en una pieza única, ideal tanto para ocasiones especiales como para looks sofisticados.\n\nMedidas aproximadas (prenda en plano):\n- Pecho: 40 cm\n- De axila a axila: 41 cm\n- Cintura: 37 cm\n- Largo total: 121 cm\n\nEstado: Prenda vintage de segunda mano. Presenta ligeras marcas visibles en algunas zonas del tejido crema, propias del uso y del paso del tiempo. Se recomienda revisar las fotografías para apreciar su estado.\n\nUna pieza especial de diseño, con mucha personalidad y el carácter único de la moda vintage.",
       "imagenes": [
         "/assets/img/uploads/vestido-sybilla-delante.png",
@@ -16,6 +17,7 @@
     {
       "disponible": true,
       "titulo": "Chaqueta Tweed - Chanel Inspired",
+      "tipo": "Chaqueta",
       "marca": "Rock & Sugar",
       "precio": "",
       "descripcion": "Chaqueta de la marca Rock & Sugar Clothing, talla M, con un diseño inspirado en las icónicas chaquetas de Chanel, pero con un toque moderno, atrevido y desenfadado.\n\nConfeccionada en tejido de tweed negro con hilos blancos y detalles ligeramente brillantes. Presenta un corte entallado y ligeramente cropped, solapas clásicas, manga larga y cierre cruzado con cuatro botones decorativos de contorno dorado.\n\nLo más especial de esta pieza son sus detalles gráficos, que contrastan con su estilo clásico: un gran número 5 en la espalda acompañado de la frase «Je ne parle pas» y letras estampadas en los puños que aportan un aire original e irreverente.\n\nUna pieza especial, perfecta para combinar con vaqueros, faldas o pantalones de vestir.\n\nMedidas aproximadas (en plano):\n- Largo: 50 cm\n- Ancho: 45 cm\n- Largo de manga: 60 cm\n- Hombro a hombro: 40 cm\n\n",
@@ -33,6 +35,7 @@
     {
       "disponible": true,
       "titulo": "Vestido negro efecto globo",
+      "tipo": "Vestido",
       "marca": "Armani Collezioni",
       "descripcion": "Elegante vestido de Armani Collezioni, en color negro, con un diseño estructurado y una silueta muy especial.\n\nPresenta un escote palabra de honor, con cuerpo semirrígido tipo corsé que se ajusta a la figura y realza la cintura. La falda tiene un corte efecto globo, con volumen suave en las caderas y un bajo ligeramente recogido que crea una silueta sofisticada.\n\nConfeccionado en un tejido exterior texturizado con motivos circulares negros en relieve y un sutil efecto jacquard, que aporta profundidad y elegancia sin perder su acabado discreto.\n\nEl interior está forrado e incorpora una estructura de sujeción en el pecho y un cierre ajustable de corchetes, tipo sujetador, para proporcionar mayor firmeza y comodidad.\n\nUna pieza especial y atemporal, perfecta para ocasiones especiales o eventos.\n\nMedidas aproximadas (en plano):\n\nPecho: 37 cm\n\nParte ajustada: 35 cm\n\nLargo total: 132 cm\"",
       "imagenes": [
@@ -46,6 +49,7 @@
     {
       "disponible": false,
       "titulo": "Vestido de seda negra con tul",
+      "tipo": "Vestido",
       "marca": "Christian Dior",
       "descripcion": "Vestido vintage Christian Dior Boutique de seda negra con tul\n\nElegante vestido largo vintage de Christian Dior Boutique Paris, confeccionado en 100% seday fabricado en Francia.\n\nDiseño sofisticado con cuerpo ajustado, escote palabra de honor y delicado tul negro drapeado sobre el pecho, que aporta volumen y un acabado romántico. Incorpora una larga caída de gasa multiposición que permite jugar con diferentes formas de llevarlo.\n\nLa silueta se ajusta al cuerpo en la parte superior y se abre ligeramente hacia el bajo, creando una caída fluida y elegante.\n\nIncluye tirantes finos desmontables, por lo que puede llevarse con tirantes o como vestido palabra de honor.\n\nMedidas aproximadas en plano:\n- Pecho: 40 cm\n- Cintura: 37 cm\n\nUna pieza especial de la moda vintage de lujo, con detalles delicados y una silueta muy femenina.",
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/dior/vestidos-dior-de-seda-negro-74395785.shtml",
@@ -62,6 +66,7 @@
       "disponible": true,
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/dior/vestidos-dior-de-lana-negro-74391169.shtml",
       "titulo": "Vestido con cinturón de hebillas ",
+      "tipo": "Vestido",
       "marca": "Christian Dior",
       "descripcion": "Elegante vestido de Christian Dior, confeccionado en tejido negro con un diseño sofisticado y atemporal.\n\nPresenta escote redondo, mangas tres cuartos y una silueta entallada que realza la cintura. Destaca su original cinturón negro de varias tiras con hebillas, que aporta un toque moderno y estructurado.\n\nLa falda tiene una caída ligeramente evasé, con pliegues que aportan movimiento y volumen de forma sutil. Un diseño muy especial, perfecto tanto para ocasiones formales como para conseguir un look elegante y refinado.\n\nMedidas aproximadas (en plano):\n- Hombros: 48 cm\n- Pecho: 36 cm\n- Cintura: 30 cm\n- Cadera: 35 cm\n- Largo total: 106 cm\n",
       "imagenes": [
@@ -75,6 +80,7 @@
     {
       "disponible": true,
       "titulo": "Vestido Negro de Tejido Perforado",
+      "tipo": "Vestido",
       "marca": "Bottega Veneta",
       "descripcion": "Vestido negro de Bottega Veneta, confeccionado en un tejido texturizado con pequeñas perforaciones distribuidas por toda la prenda. Un diseño sofisticado y atemporal, de silueta ligeramente entallada y largo por encima de la rodilla.\n\nPresenta escote redondo, manga larga y cierre frontal con botones oscuros. Los acabados lisos en la tapeta central, el cuello y los puños contrastan con la textura del tejido, aportando un toque elegante y especial. El bajo presenta una terminación ligeramente irregular y el cuello tiene un acabado deshilachado.\n\nUna pieza vintage con personalidad, perfecta para llevar como vestido o abierta a modo de sobrecamisa larga.\n\nMedidas (tomadas en plano):\n- Hombros: 47 cm\n- Axila a axila: 40 cm\n- Cintura: 37 cm\n- Cadera: 39 cm\n- Largo total: 98 cm\n- Largo de manga: 60 cm\n",
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/bottega-veneta/vestidos-bottega-veneta-de-algodon-negro-74391332.shtml",
@@ -90,6 +96,7 @@
       "disponible": true,
       "marca": "Bottega Veneta",
       "titulo": "Vestido escote drapeado",
+      "tipo": "Vestido",
       "descripcion": "Elegante vestido negro de Bottega Veneta, confeccionado en Italia, con un diseño sofisticado y atemporal.\n\nPresenta un favorecedor escote en V con drapeado que converge en el centro del pecho, creando un efecto estructurado muy especial. Su silueta entallada realza la figura, con mangas largas que incorporan pequeñas cremalleras en los puños y cierre de cremallera en la espalda.\n\nSu tejido negro de acabado mate y su corte depurado lo convierten en una pieza ideal para ocasiones especiales, cenas o eventos.\n\nEstado: Prenda vintage de segunda mano. Presenta algunas pequeñas manchas y marcas de uso visibles en las fotografías, especialmente en la zona delantera. Se muestran para reflejar fielmente su estado.\n\nMedidas aproximadas (tomadas en plano):\n- Hombros: 47 cm\n- Axila a axila: 40 cm\n- Cintura: 35 cm\n- Cadera: 39 cm\n- Largo total: 106 cm\n\n",
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/vestidos/bottega-veneta/vestidos-bottega-veneta-de-viscosa-negro-74393952.shtml",
       "imagenes": [
@@ -107,6 +114,7 @@
       "disponible": true,
       "marca": "Ralph Lauren Collection",
       "titulo": "Blusa negra satinada",
+      "tipo": "Blusa",
       "descripcion": "Blusa negra satinada Ralph Lauren Collection\n\nElegante blusa vintage de Ralph Lauren Collection en color negro, confeccionada en un tejido satinado de acabado brillante y tacto suave.\n\nPresenta un diseño de corte amplio y fluido en la parte superior, ligeramente ajustado en la cintura, creando una silueta femenina y sofisticada. Destaca por su escote barco, sus mangas largas con efecto doble capa y sus cremalleras en los puños, que permiten abrirlos para conseguir un acabado más ancho y original.\n\nSu tejido satinado aporta movimiento y un brillo sutil que la convierte en una pieza especial, perfecta tanto para ocasiones elegantes como para combinar con prendas más informales.",
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/tops/ralph-lauren-collection/partes-de-arriba-ralph-lauren-collection-de-seda-negro-74391827.shtml",
       "imagenes": [
@@ -122,6 +130,7 @@
       "disponible": true,
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/monos/sybilla/monos-sybilla-de-viscosa-negro-74392355.shtml",
       "titulo": "Mono negro ",
+      "tipo": "Mono",
       "marca": "SYBILLA",
       "descripcion": "Mono largo negro de Sybilla, con un diseño elegante y minimalista. Presenta escote redondo, tirantes anchos y un cuerpo entallado que estiliza la figura, con costuras que definen la cintura y una parte inferior de pernera larga y caída fluida. Cuenta con cierre de cremallera en la espalda.\n\nUna pieza atemporal y versátil, ideal tanto para ocasiones especiales como para looks más sofisticados.\n\nEstado: Prenda de segunda mano que presenta algunas manchas y marcas de uso, especialmente visibles en la zona de las axilas. Estos defectos se muestran en las fotografías y se han tenido en cuenta en su estado de conservación.\n\nMedidas aproximadas (en plano):\n\n- Axila a axila: 40 cm\n- Cintura: 35 cm\n- Largo total: 131 cm\n",
       "imagenes": [

@@ -4,6 +4,8 @@ const CATEGORIES = [
   { key: "libros", label: "Libros", file: "content/libros.json" },
 ];
 
+const TIPOS_ROPA = ["Chaqueta", "Mono", "Vestido", "Blusa"];
+
 function formatPrice(value) {
   if (value === undefined || value === null || value === "") return "";
   const num = Number(value);
@@ -41,28 +43,76 @@ function renderCard(item, cat, idx) {
   `;
 }
 
-function attachHoverCycle(hoverEl, imgEl, images, getStartIndex) {
-  if (!hoverEl || !imgEl || !images || images.length <= 1) return;
-  let timer = null;
-  hoverEl.addEventListener("mouseenter", () => {
-    const start = typeof getStartIndex === "function" ? getStartIndex() : 0;
+function setupImageInteractions({ container, imgEl, images, linkEl, getIndex, setIndex }) {
+  if (!container || !imgEl || !images || images.length <= 1) return;
+
+  const getIdx = typeof getIndex === "function" ? getIndex : () => 0;
+  const setIdx = typeof setIndex === "function" ? setIndex : () => {};
+
+  function show(i) {
+    const clamped = ((i % images.length) + images.length) % images.length;
+    setIdx(clamped);
+    imgEl.src = images[clamped];
+  }
+
+  // Hover: auto-cycle through the photos once, then settle back (desktop)
+  let hoverTimer = null;
+  container.addEventListener("mouseenter", () => {
+    const start = getIdx();
     let step = 0;
-    timer = setInterval(() => {
+    hoverTimer = setInterval(() => {
       step++;
       if (step >= images.length) {
-        imgEl.src = images[start];
-        clearInterval(timer);
-        timer = null;
+        clearInterval(hoverTimer);
+        hoverTimer = null;
+        show(start);
         return;
       }
       imgEl.src = images[(start + step) % images.length];
     }, 1100);
   });
-  hoverEl.addEventListener("mouseleave", () => {
-    if (timer) clearInterval(timer);
-    timer = null;
-    const resetIdx = typeof getStartIndex === "function" ? getStartIndex() : 0;
-    imgEl.src = images[resetIdx];
+  container.addEventListener("mouseleave", () => {
+    if (hoverTimer) clearInterval(hoverTimer);
+    hoverTimer = null;
+    show(getIdx());
+  });
+
+  // Swipe: change photo on touch devices (mobile)
+  let startX = 0;
+  let startY = 0;
+  let tracking = false;
+  let swiped = false;
+  container.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) return;
+    if (hoverTimer) {
+      clearInterval(hoverTimer);
+      hoverTimer = null;
+    }
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+    tracking = true;
+    swiped = false;
+  }, { passive: true });
+  container.addEventListener("touchmove", (e) => {
+    if (!tracking || swiped) return;
+    const dx = e.touches[0].clientX - startX;
+    const dy = e.touches[0].clientY - startY;
+    if (Math.abs(dx) > 18 && Math.abs(dx) > Math.abs(dy)) swiped = true;
+  }, { passive: true });
+  container.addEventListener("touchend", (e) => {
+    if (!tracking) return;
+    tracking = false;
+    if (!swiped) return;
+    const touch = e.changedTouches[0];
+    const dx = (touch ? touch.clientX : startX) - startX;
+    show(getIdx() + (dx < 0 ? 1 : -1));
+    if (linkEl) {
+      const suppressClick = (ev) => {
+        ev.preventDefault();
+        linkEl.removeEventListener("click", suppressClick);
+      };
+      linkEl.addEventListener("click", suppressClick, { once: true });
+    }
   });
 }
 
@@ -75,7 +125,16 @@ function attachGridHoverCycles(grid, itemsList) {
     const images = (item.imagenes || []).filter(Boolean);
     const thumbEl = card.querySelector(".thumb");
     const imgEl = card.querySelector(".thumb img");
-    attachHoverCycle(thumbEl, imgEl, images);
+    const linkEl = card.querySelector(".thumb-link");
+    let current = 0;
+    setupImageInteractions({
+      container: thumbEl,
+      imgEl,
+      images,
+      linkEl,
+      getIndex: () => current,
+      setIndex: (i2) => { current = i2; },
+    });
   });
 }
 
@@ -93,39 +152,102 @@ async function loadCategory(cat) {
 async function initStore() {
   const grid = document.getElementById("product-grid");
   const tabs = document.getElementById("cat-tabs");
+  const tipoSelect = document.getElementById("filter-tipo");
+  const marcaSelect = document.getElementById("filter-marca");
   if (!grid || !tabs) return;
 
   const params = new URLSearchParams(window.location.search);
   let active = params.get("cat") || CATEGORIES[0].key;
+  let filtroTipo = "";
+  let filtroMarca = "";
 
   const cache = {};
   for (const cat of CATEGORIES) {
     cache[cat.key] = await loadCategory(cat);
   }
 
-  function render() {
+  function updateFilterOptions() {
+    const baseItems = cache[active] || [];
+
+    if (tipoSelect) {
+      tipoSelect.style.display = active === "ropa" ? "" : "none";
+      if (active === "ropa") {
+        tipoSelect.innerHTML = `<option value="">Todos los tipos</option>` +
+          TIPOS_ROPA.map((t) => `<option value="${t}">${t}</option>`).join("");
+        tipoSelect.value = TIPOS_ROPA.includes(filtroTipo) ? filtroTipo : "";
+        filtroTipo = tipoSelect.value;
+      } else {
+        filtroTipo = "";
+      }
+    }
+
+    const tipoFiltered = active === "ropa" && filtroTipo
+      ? baseItems.filter((it) => it.tipo === filtroTipo)
+      : baseItems;
+
+    if (marcaSelect) {
+      const marcas = Array.from(new Set(tipoFiltered.map((it) => (it.marca || "").trim()).filter(Boolean)))
+        .sort((a, b) => a.localeCompare(b, "es"));
+      marcaSelect.innerHTML = `<option value="">Todas las marcas</option>` +
+        marcas.map((m) => `<option value="${escapeHtml(m)}">${escapeHtml(m)}</option>`).join("");
+      marcaSelect.value = marcas.includes(filtroMarca) ? filtroMarca : "";
+      filtroMarca = marcaSelect.value;
+    }
+  }
+
+  function filteredEntries() {
     const items = cache[active] || [];
+    return items
+      .map((item, idx) => ({ item, idx }))
+      .filter(({ item }) => {
+        if (active === "ropa" && filtroTipo && item.tipo !== filtroTipo) return false;
+        if (filtroMarca && (item.marca || "").trim() !== filtroMarca) return false;
+        return true;
+      });
+  }
+
+  function render() {
     tabs.querySelectorAll("button").forEach((b) => {
       b.classList.toggle("active", b.dataset.cat === active);
     });
-    if (items.length === 0) {
+    const entries = filteredEntries();
+    if (entries.length === 0) {
       grid.innerHTML = `<p class="empty-state">Próximamente, nuevas piezas…</p>`;
       return;
     }
-    grid.innerHTML = items.map((item, idx) => renderCard(item, active, idx)).join("");
-    attachGridHoverCycles(grid, items);
+    grid.innerHTML = entries.map(({ item, idx }) => renderCard(item, active, idx)).join("");
+    attachGridHoverCycles(grid, entries.map(({ item }) => item));
   }
 
   tabs.querySelectorAll("button").forEach((btn) => {
     btn.addEventListener("click", () => {
       active = btn.dataset.cat;
+      filtroTipo = "";
+      filtroMarca = "";
       const url = new URL(window.location);
       url.searchParams.set("cat", active);
       window.history.replaceState({}, "", url);
+      updateFilterOptions();
       render();
     });
   });
 
+  if (tipoSelect) {
+    tipoSelect.addEventListener("change", () => {
+      filtroTipo = tipoSelect.value;
+      updateFilterOptions();
+      render();
+    });
+  }
+
+  if (marcaSelect) {
+    marcaSelect.addEventListener("change", () => {
+      filtroMarca = marcaSelect.value;
+      render();
+    });
+  }
+
+  updateFilterOptions();
   render();
 }
 
@@ -309,7 +431,18 @@ async function initProductoPage() {
   }
 
   const fotoPrincipal = document.querySelector(".producto-foto-principal");
-  attachHoverCycle(fotoPrincipal, mainImg, imagenes, () => activeIndex);
+  setupImageInteractions({
+    container: fotoPrincipal,
+    imgEl: mainImg,
+    images: imagenes,
+    getIndex: () => activeIndex,
+    setIndex: (i) => {
+      activeIndex = i;
+      if (miniaturas) {
+        miniaturas.querySelectorAll(".miniatura").forEach((b, bi) => b.classList.toggle("active", bi === i));
+      }
+    },
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
