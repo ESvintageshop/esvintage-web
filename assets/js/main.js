@@ -37,7 +37,7 @@ function renderCard(item, cat, idx) {
       </a>
       ${marca}
       <h3><a href="${link}">${titulo}</a></h3>
-      <div class="price">${sold ? '<span class="sold-tag">Agotado</span>' : formatPrice(item.precio)}</div>
+      <div class="price">${sold ? '<span class="sold-tag">Vendido</span>' : formatPrice(item.precio)}</div>
       ${comprarBtn}
     </div>
   `;
