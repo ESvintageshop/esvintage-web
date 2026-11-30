@@ -154,7 +154,16 @@ async function initStore() {
   const tabs = document.getElementById("cat-tabs");
   const tipoSelect = document.getElementById("filter-tipo");
   const marcaSelect = document.getElementById("filter-marca");
+  const filtersToggle = document.getElementById("filters-toggle");
+  const filtersBar = document.getElementById("filters-bar");
   if (!grid || !tabs) return;
+
+  if (filtersToggle && filtersBar) {
+    filtersToggle.addEventListener("click", () => {
+      const isOpen = filtersBar.classList.toggle("open");
+      filtersToggle.classList.toggle("active", isOpen);
+    });
+  }
 
   const params = new URLSearchParams(window.location.search);
   let active = params.get("cat") || CATEGORIES[0].key;
