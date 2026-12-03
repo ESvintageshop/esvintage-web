@@ -215,7 +215,8 @@
         "/assets/img/uploads/chaqueta-plateada-zara-tejido.png",
         "/assets/img/uploads/chaqueta-plateada-zara-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11070355751-chaqueta-brillos-plateada"
     },
     {
       "disponible": true,
@@ -230,7 +231,8 @@
         "/assets/img/uploads/blazer-lentejuelas-zara.-cercapng.png",
         "/assets/img/uploads/blazer-lentejuelas-zara.-tejido.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11070401826-blazer-de-lentejuelas"
     },
     {
       "disponible": true,
@@ -245,7 +247,8 @@
         "/assets/img/uploads/vestido-lentejuelas-negro-tirantes.png",
         "/assets/img/uploads/vestido-lentejuelas-negro-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11070432723-vestido-lentejuelas-negro"
     },
     {
       "disponible": true,
@@ -265,12 +268,6 @@
       "fecha_subida": "2026-12-03T11:36:26.128Z"
     },
     {
-      "disponible": true,
-      "descripcion": "Vestido largo negro de diseño camisero, confeccionado en tejido con pequeñas aplicaciones brillantes que aportan luminosidad y sofisticación.\n\nPresenta escote en pico, cuello camisero y puños anchos de acabado satinado, manga larga y botonadura delantera. Su diseño incorpora un drapeado cruzado a la altura de la cintura que estiliza la silueta, acompañado de una falda de corte recto y caída fluida.\n\nUna pieza elegante y versátil, ideal para cenas, fiestas y ocasiones especiales.\n\nMedidas aproximadas tomadas en plano:\n- Hombros: 42 cm\n- Largo de manga: 60 cm\n- Largo total: 127 cm",
-      "titulo": "Vestido camisero brillos",
-      "tipo": "Vestido",
-      "precio": "",
-      "marca": "ZARA",
       "imagenes": [
         "/assets/img/uploads/vestido-negro-camisero-delante.png",
         "/assets/img/uploads/vestido-negro-camisero-cerca.png",
@@ -278,7 +275,14 @@
         "/assets/img/uploads/vestido-negro-camisero-detras.png",
         "/assets/img/uploads/vestido-negro-camisero-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "precio": "",
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "descripcion": "Vestido largo negro de diseño camisero, confeccionado en tejido con pequeñas aplicaciones brillantes que aportan luminosidad y sofisticación.\n\nPresenta escote en pico, cuello camisero y puños anchos de acabado satinado, manga larga y botonadura delantera. Su diseño incorpora un drapeado cruzado a la altura de la cintura que estiliza la silueta, acompañado de una falda de corte recto y caída fluida.\n\nUna pieza elegante y versátil, ideal para cenas, fiestas y ocasiones especiales.\n\nMedidas aproximadas tomadas en plano:\n- Hombros: 42 cm\n- Largo de manga: 60 cm\n- Largo total: 127 cm",
+      "disponible": true,
+      "tipo": "Vestido",
+      "titulo": "Vestido camisero brillos",
+      "marca": "ZARA",
+      "enlace_compra": "https://www.vinted.es/items/11070559165-vestido-camisero-brillos"
     },
     {
       "disponible": true,
