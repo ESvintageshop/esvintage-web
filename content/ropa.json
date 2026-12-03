@@ -298,7 +298,8 @@
         "/assets/img/uploads/vestido-rosa-palo-etiqueta.png"
       ],
       "tipo": "Vestido",
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11074634869-vestido-floral-rosa"
     },
     {
       "disponible": true,
@@ -314,7 +315,8 @@
         "/assets/img/uploads/vestido-rojo-zara-abertura.png",
         "/assets/img/uploads/vestido-rojo-zara-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11074604343-vestido-midi-rojo"
     },
     {
       "disponible": true,
@@ -344,7 +346,8 @@
         "/assets/img/uploads/vestido-tirantes-pedreria-manchas.png",
         "/assets/img/uploads/vestido-tirantes-pedreria-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-03T11:36:26.128Z"
+      "fecha_subida": "2026-12-03T11:36:26.128Z",
+      "enlace_compra": "https://www.vinted.es/items/11074669361-vestido-tirantes-pedreria"
     },
     {
       "disponible": true,
