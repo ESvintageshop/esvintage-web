@@ -381,7 +381,7 @@
         "/assets/img/uploads/top-pedreria-de-lado-por-detras.png",
         "/assets/img/uploads/top-pedreria-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:49:21.974Z"
+      "fecha_subida": "2026-12-09T12:03:11.677Z"
     },
     {
       "disponible": true,
@@ -397,7 +397,7 @@
         "/assets/img/uploads/vestido-lentejuelas-ajustado-parte-abajo.png",
         "/assets/img/uploads/vestido-lentejuelas-ajustado-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:49:21.974Z"
+      "fecha_subida": "2026-12-09T12:03:11.677Z"
     },
     {
       "disponible": true,
@@ -412,7 +412,7 @@
         "/assets/img/uploads/mono-volantes-tul-abajo.png",
         "/assets/img/uploads/mono-volantes-tul-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:49:21.974Z"
+      "fecha_subida": "2026-12-09T12:03:11.677Z"
     },
     {
       "disponible": true,
@@ -428,7 +428,21 @@
         "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-atras.png",
         "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:49:21.974Z"
+      "fecha_subida": "2026-12-09T12:03:11.677Z"
+    },
+    {
+      "disponible": true,
+      "marca": "FELIPE VARELA",
+      "titulo": "Vestido brillo azul oscuro",
+      "descripcion": "Elegante vestido de noche de la firma Felipe Varela, confeccionado en un tejido azul oscuro con delicados reflejos brillantes que aportan luminosidad y sofisticación a la prenda.\n\nSu diseño sin mangas presenta un escote barco en el delantero y un pronunciado escote en V en la espalda, creando un equilibrio entre elegancia clásica y feminidad. El cuerpo entallado incorpora costuras que realzan la silueta, mientras que la amplia banda de tejido drapeado en la cintura aporta definición y un delicado contraste de texturas.\n\nLa falda larga, de caída fluida y ligeramente evasé en el bajo, proporciona movimiento y estiliza la figura. Cuenta con cierre de cremallera trasera y forro interior.\n\nUna pieza de elegancia atemporal, con un brillo discreto y refinado, ideal para bodas de noche, cenas de gala, celebraciones y ocasiones especiales.\n\n- Marca: Felipe Varela.\n- Talla: 42.\n- Color: Azul oscuro.\n- Largo: Hasta los pies.\n- Escote delantero: Barco.\n- Escote trasero: En V.\n- Manga: Sin mangas.\n- Corte: Entallado en la cintura con falda fluida.\n- Cierre: Cremallera trasera.\n- Detalles: Tejido con brillo sutil y banda drapeada en la cintura.\n- Forro interior: Sí.",
+      "imagenes": [
+        "/assets/img/uploads/vestido-azul-oscuro-brillo-delante.png",
+        "/assets/img/uploads/vestido-azul-oscuro-brillo-cerca.png",
+        "/assets/img/uploads/vestido-azul-oscuro-brillo-detras.png",
+        "/assets/img/uploads/vestido-azul-oscuro-brillo-detras-cerca.png",
+        "/assets/img/uploads/vestido-azul-oscuro-brillo-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-09T12:03:11.677Z"
     }
   ]
 }
