@@ -366,6 +366,22 @@
       ],
       "fecha_subida": "2026-12-03T11:36:26.128Z",
       "enlace_compra": "https://es.vestiairecollective.com/mujer-ropa/tops/yves-saint-laurent/partes-de-arriba-yves-saint-laurent-de-seda-otro-74557196.shtml"
+    },
+    {
+      "disponible": true,
+      "tipo": "Blusa",
+      "titulo": "Top pedreria",
+      "marca": "ESCADA",
+      "descripcion": "Sofisticado top de la firma Escada, sin mangas y con escote redondo amplio. Destaca por su elaborado bordado de pequeños abalorios blancos/plateados sobre una base negra, que dibujan motivos geométricos concéntricos de inspiración Art Déco, aportando luminosidad, textura y profundidad a la prenda.\n\nSu corte ligeramente entallado estiliza la silueta, mientras que la espalda en tejido negro liso crea un elegante contraste con la riqueza ornamental del delantero. El escote y las sisas están rematados con delicados ribetes de pedrería blaca/plateada.\n\nUna pieza versátil y atemporal, ideal para combinar con pantalones de sastrería, faldas o prendas de terciopelo, tanto en ocasiones especiales como en estilismos de noche.\n\n- Marca: Escada.\n- Talla: S.\n- Color: Negro y plateado.\n- Escote: Redondo amplio.\n- Corte: Ligeramente entallado, sin mangas.\n- Espalda: Tejido negro liso.\n- Detalles: Bordado geométrico de abalorios blancos/plateados.",
+      "imagenes": [
+        "/assets/img/uploads/top-pedreria-delante.png",
+        "/assets/img/uploads/top-pedreria-cerca.png",
+        "/assets/img/uploads/top-pedreria-detras.png",
+        "/assets/img/uploads/top-pedreria-de-lado.png",
+        "/assets/img/uploads/top-pedreria-de-lado-por-detras.png",
+        "/assets/img/uploads/top-pedreria-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-09T11:36:26.852Z"
     }
   ]
 }
