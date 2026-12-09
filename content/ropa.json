@@ -381,7 +381,7 @@
         "/assets/img/uploads/top-pedreria-de-lado-por-detras.png",
         "/assets/img/uploads/top-pedreria-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:46:55.111Z"
+      "fecha_subida": "2026-12-09T11:49:21.974Z"
     },
     {
       "disponible": true,
@@ -397,7 +397,7 @@
         "/assets/img/uploads/vestido-lentejuelas-ajustado-parte-abajo.png",
         "/assets/img/uploads/vestido-lentejuelas-ajustado-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:46:55.111Z"
+      "fecha_subida": "2026-12-09T11:49:21.974Z"
     },
     {
       "disponible": true,
@@ -412,7 +412,23 @@
         "/assets/img/uploads/mono-volantes-tul-abajo.png",
         "/assets/img/uploads/mono-volantes-tul-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:46:55.111Z"
+      "fecha_subida": "2026-12-09T11:49:21.974Z"
+    },
+    {
+      "disponible": true,
+      "marca": "EMPORIO ARMANI",
+      "titulo": "Chaqueta semitransparente lentejuelas",
+      "tipo": "Chaqueta",
+      "descripcion": "Sofisticada chaqueta de la firma Emporio Armani, confeccionada en un delicado tejido de punto calado semitransparente. Su diseño combina líneas verticales de lentejuelas negras con una estructura de tejido abierto que crea un elegante juego de transparencias, texturas y reflejos.\n\nPresenta escote redondo, manga larga y corte ligeramente holgado, con una caída natural y favorecedora. El cierre delantero mediante pequeños botones forrados en negro genera sutiles aberturas entre ellos, aportando un carácter distintivo a la prenda.\n\nSu diseño permite llevarla tanto abierta, sobre un vestido o un top lencero, como cerrada, convirtiéndola en la protagonista del estilismo. Las lentejuelas recorren tanto el delantero como la espalda y las mangas, aportando luminosidad con cada movimiento.\n\nUna pieza especial y versátil que combina la elegancia atemporal con un toque de sofisticación, perfecta para estilismos de noche, ocasiones especiales o para elevar un conjunto más informal.\n\n- Marca: Emporio Armani.\n- Talla: 38.\n- Color: Negro.\n- Tejido: Punto calado semitransparente.\n- Escote: Redondo.\n- Manga: Larga.\n- Corte: Ligeramente holgado.\n- Cierre: Botones delanteros forrados.\n- Detalles: Lentejuelas negras dispuestas en líneas verticales.\n- Estilo: Se puede llevar abierta o cerrada.",
+      "imagenes": [
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-delante.png",
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-cerca.png",
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-detalles.png",
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-de-lado.png",
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-atras.png",
+        "/assets/img/uploads/chaqueta-semitransparente-lentejuelas-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-09T11:49:21.974Z"
     }
   ]
 }
