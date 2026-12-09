@@ -381,7 +381,7 @@
         "/assets/img/uploads/top-pedreria-de-lado-por-detras.png",
         "/assets/img/uploads/top-pedreria-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:38:52.529Z"
+      "fecha_subida": "2026-12-09T11:46:55.111Z"
     },
     {
       "disponible": true,
@@ -397,7 +397,22 @@
         "/assets/img/uploads/vestido-lentejuelas-ajustado-parte-abajo.png",
         "/assets/img/uploads/vestido-lentejuelas-ajustado-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:38:52.529Z"
+      "fecha_subida": "2026-12-09T11:46:55.111Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Mono volantes tul ",
+      "descripcion": "Elegante mono largo negro que combina sofisticación y feminidad. La parte superior, confeccionada en tul semitransparente, presenta un pronunciado escote en V decorado con lentejuelas y abalorios negros que aportan luminosidad y textura. Incorpora copas interiores para una mayor comodidad y cobertura en la zona del pecho.\n\nLos volantes de tul en los hombros aportan volumen y movimiento, mientras que la cintura marcada y el pantalón largo de pierna ancha estilizan la silueta y proporcionan una caída fluida y elegante.\n\nUna pieza especial, ideal para eventos, celebraciones y ocasiones de noche.\n\n- Marca: Elisabetta Franchi Gold.\n- Talla: 44 italiana (equivalente aproximadamente a una 40 española).\n- Color: Negro.\n- Escote: En V con copas incorporadas.\n- Corte: Cintura definida y pernera ancha.\n- Detalles: Tul semitransparente, volantes, lentejuelas y abalorios.",
+      "tipo": "Mono",
+      "marca": "Elisabetta Franchi Gold",
+      "imagenes": [
+        "/assets/img/uploads/mono-volantes-tul-delante.png",
+        "/assets/img/uploads/mono-volantes-tul-cerca.png",
+        "/assets/img/uploads/mono-volantes-tul-detalles.png",
+        "/assets/img/uploads/mono-volantes-tul-abajo.png",
+        "/assets/img/uploads/mono-volantes-tul-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-09T11:46:55.111Z"
     }
   ]
 }
