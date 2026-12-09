@@ -494,7 +494,41 @@
         "/assets/img/uploads/vestido-bordados-dorados-detras-cerca.png",
         "/assets/img/uploads/vestido-bordados-dorados-falda.png"
       ],
-      "fecha_subida": "2026-12-09T19:11:45.158Z"
+      "fecha_subida": "2026-12-09T19:11:45.158Z",
+      "tipo": "Vestido",
+      "enlace_compra": "https://www.vinted.es/items/11154221526-vestido-bordados-dorados",
+      "marca": ""
+    },
+    {
+      "disponible": true,
+      "marca": "MAX MARA",
+      "tipo": "Vestido",
+      "titulo": "Vestido escote halter y detalle de plumas",
+      "descripcion": "\"Sofisticado vestido largo negro confeccionado en un tejido ligero y fluido. Presenta un escote halter pronunciado en V, con una delicada aplicación de tul semitransparente en la parte central y un cuerpo drapeado que estiliza la silueta.\n\nDestaca por su espectacular adorno de plumas negras en la cintura, acompañado de una pieza central de pedrería de formas geométricas y pequeños abalorios brillantes distribuidos sobre el cuerpo.\n\nLa espalda descubierta, con detalles drapeados y cierre de cremallera, aporta un toque de sensualidad y elegancia. Su falda larga, de caída fluida y ligero vuelo, proporciona movimiento y delicadeza.\n\nUna pieza de marcada personalidad y sofisticación, ideal para galas, bodas de noche y ocasiones especiales.\n\n- Color: Negro.\n- Largo: Maxi.\n- Escote: Halter pronunciado en V.\n- Espalda: Descubierta con efecto drapeado.\n- Cierre: Cremallera trasera y sujeción en el cuello.\n- Detalles: Plumas negras, pedrería y aplicación de tul semitransparente.\"",
+      "imagenes": [
+        "/assets/img/uploads/vestido-halter-detalle-plumas-delante.png",
+        "/assets/img/uploads/vestido-halter-detalle-plumas-cerca.png",
+        "/assets/img/uploads/vestido-halter-detalle-plumas-detalles.png",
+        "/assets/img/uploads/vestido-halter-detalle-plumas-de-lado-.png",
+        "/assets/img/uploads/vestido-halter-detalle-plumas-detars.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11153398954-vestido-escote-halter-y-detalle-de-plumas",
+      "fecha_subida": "2026-12-09T19:30:12.188Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Vestido de terciopelo con pedrería",
+      "tipo": "Vestido",
+      "descripcion": "Sofisticado vestido midi de los años 50, de terciopelo en azul noche, de tonalidad tan profunda que roza el negro. Presenta un escote palabra de honor y un cuerpo entallado que realza la cintura, dando paso a una falda de corte evasé con vuelo y una caída elegante.\n\nDestaca por su elaborado bordado de abalorios brillantes, dispuestos en líneas diagonales y motivos ondulados de inspiración Art Déco, que recorren tanto el delantero como la espalda. El contraste entre la luminosidad de la pedrería y la suavidad del terciopelo aporta profundidad y sofisticación.\n\nCuenta con cierre de cremallera central en la espalda.\n\nUna pieza de elegancia atemporal, perfecta para eventos de noche, celebraciones y ocasiones especiales.\n\n- Color: Azul noche, casi negro.\n- Tejido: Terciopelo.\n- Largo: Midi.\n- Escote: Palabra de honor.\n- Corte: Cintura entallada y falda con vuelo.\n- Cierre: Cremallera trasera.\n- Detalles: Bordados de pedrería y abalorios brillantes.",
+      "imagenes": [
+        "/assets/img/uploads/vestido-terciopelo-pedreria-delante.png",
+        "/assets/img/uploads/vestido-terciopelo-pedreria-cerca.png",
+        "/assets/img/uploads/vestido-terciopelo-pedreria-detalles.png",
+        "/assets/img/uploads/vestido-terciopelo-pedreria-de-lado.png",
+        "/assets/img/uploads/vestido-terciopelo-pedreria-detras.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11153338010-vestido-de-terciopelo-con-pedreria",
+      "fecha_subida": "2026-12-09T19:30:12.188Z"
     }
   ]
 }
