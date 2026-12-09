@@ -381,7 +381,23 @@
         "/assets/img/uploads/top-pedreria-de-lado-por-detras.png",
         "/assets/img/uploads/top-pedreria-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-09T11:36:26.852Z"
+      "fecha_subida": "2026-12-09T11:38:52.529Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Vestido largo de terciopelo negro y lentejuelas",
+      "descripcion": "Elegante vestido largo de la firma Escada que combina la sofisticación del terciopelo negro con la luminosidad de las lentejuelas en tonos gris metalizado.\n\nPresenta un pronunciado escote en V, ribeteado con delicados abalorios, y un cuerpo entallado que realza la cintura. El original corte geométrico en pico que une ambos tejidos estiliza la silueta y aporta un carácter distintivo a la prenda.\n\nLa espalda, parcialmente descubierta y con tirantes finos, mantiene el acabado de lentejuelas. La falda de terciopelo negro presenta una caída elegante, con una abertura trasera que facilita el movimiento.\n\nUna pieza de elegancia atemporal que evoca el glamour del Hollywood clásico, perfecta para galas, eventos de noche y ocasiones especiales.\n\n- Marca: Escada.\n- Talla: 36.\n- Color: Negro y gris metalizado.\n- Tejido: Terciopelo y lentejuelas.\n- Largo: Maxi.\n- Escote: En V con ribete de abalorios.\n- Corte: Entallado con falda larga y abertura trasera.\n- Detalles: Lentejuelas, pedrería y terminaciones geométricas.",
+      "tipo": "Vestido",
+      "marca": "ESCADA",
+      "imagenes": [
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-delante.png",
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-cerca.png",
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-detras.png",
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-por-detras-cerca.png",
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-parte-abajo.png",
+        "/assets/img/uploads/vestido-lentejuelas-ajustado-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-09T11:38:52.529Z"
     }
   ]
 }
