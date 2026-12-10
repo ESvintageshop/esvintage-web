@@ -532,6 +532,23 @@
       ],
       "enlace_compra": "https://www.vinted.es/items/11153338010-vestido-de-terciopelo-con-pedreria",
       "fecha_subida": "2026-12-09T19:33:33.709Z"
+    },
+    {
+      "disponible": true,
+      "descripcion": "Elegante chaqueta vintage en color marfil, de corte entallado y silueta estructurada, que destaca por su exquisita decoración floral en contraste negro.\n\nPresenta un escote en V sin solapas, hombros estructurados y manga larga. Su diseño incorpora delicados bordados de hojas y ramas realizados con pequeñas cuentas negras, que recorren simétricamente la parte delantera desde los hombros hasta el bajo. Las aplicaciones florales de pedrería negra facetada y pequeños detalles brillantes aportan textura, relieve y luminosidad a la prenda.\n\nLa cintura marcada y las costuras curvas realzan la silueta femenina. Cuenta con cierre frontal mediante corchetes de presión ocultos y un botón negro decorativo con acabado trenzado. La espalda es lisa, manteniendo una estética elegante y equilibrada.\n\nUna pieza sofisticada y atemporal, ideal tanto para ocasiones especiales como para combinar con prendas más contemporáneas, convirtiéndose en la protagonista de cualquier estilismo.\n\n- Color: marfil y negro.\n- Talla estimada: M.\n- Corte: entallado.\n- Cierre: corchetes de presión ocultos.\n- Estado de conservación: buen estado general. Presenta ligeras manchas en la zona del cuello, propias del uso, de poca importancia estética.\n\nUna pieza vintage singular, con carácter y una especial atención al detalle.",
+      "precio": -8,
+      "tipo": "Chaqueta",
+      "titulo": "Chaqueta marfil pedrería",
+      "imagenes": [
+        "/assets/img/uploads/chaqueta-marfil-delante.png",
+        "/assets/img/uploads/chaqueta-marfil-detalles.png",
+        "/assets/img/uploads/chaqueta-marfil-abajo.png",
+        "/assets/img/uploads/chaqueta-marfil-hombros.png",
+        "/assets/img/uploads/chaqueta-marfil-botones.png",
+        "/assets/img/uploads/chaqueta-marfil-detras.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11161123813-chaqueta-marfil-pedreria",
+      "fecha_subida": "2026-12-10T11:23:54.237Z"
     }
   ]
 }
