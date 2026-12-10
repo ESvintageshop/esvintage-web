@@ -4,7 +4,7 @@ const CATEGORIES = [
   { key: "libros", label: "Libros", file: "content/libros.json" },
 ];
 
-const TIPOS_ROPA = ["Chaqueta", "Mono", "Vestido", "Blusa"];
+const TIPOS_ROPA = ["Chaqueta", "Mono", "Vestido", "Blusa", "Conjunto"];
 
 function formatPrice(value) {
   if (value === undefined || value === null || value === "") return "";

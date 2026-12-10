@@ -58,7 +58,7 @@ collections:
             fields:
               - { name: "marca", label: "Marca", widget: "string", required: false, hint: "Se mostrará en mayúsculas sobre el nombre." }
               - { name: "titulo", label: "Nombre", widget: "string" }
-              - { name: "tipo", label: "Tipo de prenda", widget: "select", options: ["Chaqueta", "Mono", "Vestido", "Blusa"], required: false, hint: "Para poder filtrarlo en la tienda." }
+              - { name: "tipo", label: "Tipo de prenda", widget: "select", options: ["Chaqueta", "Mono", "Vestido", "Blusa", "Conjunto"], required: false, hint: "Para poder filtrarlo en la tienda." }
               - { name: "precio", label: "Precio (€)", widget: "number", value_type: "float", required: false, hint: "Déjalo vacío si todavía no quieres poner precio." }
               - { name: "descripcion", label: "Descripción", widget: "text", required: false }
               - { name: "talla", label: "Talla", widget: "string", required: false }
