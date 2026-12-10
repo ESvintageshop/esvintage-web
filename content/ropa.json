@@ -666,6 +666,22 @@
         "/assets/img/uploads/vestido-negro-de-espalda-cruzada-etiqueta.png"
       ],
       "fecha_subida": "2026-12-10T16:02:59.743Z"
+    },
+    {
+      "disponible": true,
+      "marca": "ARMANI COLLEZIONI",
+      "titulo": "Blazer estampado floral",
+      "tipo": "Chaqueta",
+      "descripcion": "Elegante blazer de Armani Collezioni, confeccionada en Italia en una exquisita mezcla de lana y seda. Presenta un tejido de textura jacquard en color marfil con estampado floral abstracto en negro, de inspiración pictórica y con un delicado acabado luminoso.\n\nSu diseño de corte entallado, hombros estructurados y amplias solapas redondeadas realza la silueta femenina. Destaca por su original lazada decorativa frontal confeccionada en el mismo tejido, que aporta un toque distintivo y sofisticado.\n\nCierre delantero mediante tres broches de presión, detalle de botón nacarado, mangas largas, bajo redondeado y forro interior satinado en color marfil.\n\nUna pieza que refleja la elegancia y la exquisita sastrería italiana característica de Armani, perfecta tanto para ocasiones especiales como para estilismos más contemporáneos.\n\n- Talla: 40 italiana (36 española aproximadamente).\n- Composición: 68 % lana y 32 % seda.\n- Forro: 100 % poliéster.\n- Fabricada en Italia.",
+      "imagenes": [
+        "/assets/img/uploads/blazer-estampada-delante.png",
+        "/assets/img/uploads/blazer-estampada-cerca.png",
+        "/assets/img/uploads/blazer-estampada-detras.png",
+        "/assets/img/uploads/blazer-estampada-botones.png",
+        "/assets/img/uploads/blazer-estampada-estiqueta.png",
+        "/assets/img/uploads/blazer-estampada-composición.png"
+      ],
+      "fecha_subida": "2026-12-10T16:18:51.282Z"
     }
   ]
 }
