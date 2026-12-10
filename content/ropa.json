@@ -617,6 +617,23 @@
         "/assets/img/uploads/vestido-terciopelo-verde-etiqueta-2.png"
       ],
       "fecha_subida": "2026-12-10T13:22:36.160Z"
+    },
+    {
+      "disponible": true,
+      "marca": "PRADA",
+      "titulo": "Vestido drapeado terciopelo color burdeos ",
+      "tipo": "Vestido",
+      "descripcion": "Vestido midi de Prada confeccionado en terciopelo de color burdeos oscuro, con un acabado luminoso que crea diferentes matices e intensidades de color según la incidencia de la luz.\n\nDe silueta entallada y sin mangas, presenta un escote barco asimétrico con un delicado detalle de tejido plegado a la altura de uno de los hombros. Su diseño destaca por el elaborado drapeado lateral, que recorre el cuerpo desde la sisa hasta la cadera, creando pliegues horizontales y diagonales que estilizan la figura y aportan movimiento a la prenda.\n\nLa falda, de corte ajustado y caída natural, mantiene la elegancia de la silueta. La espalda presenta un diseño más depurado, con costuras verticales que realzan el entalle y cierre mediante cremallera central.\n\nUna pieza sofisticada y atemporal, que combina la riqueza del terciopelo con una confección de carácter escultural. Ideal para cenas especiales, celebraciones y eventos de noche.\n\n- Marca: Prada.\n- Talla: 40 italiana.\n- Color: burdeos oscuro.\n- Tejido: terciopelo.\n- Fabricado en Italia.\n",
+      "imagenes": [
+        "/assets/img/uploads/vestido-burdeos-terciopelo-delante.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-cerca.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-frunce.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-de-lado.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-detras.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-detalles.png",
+        "/assets/img/uploads/vestido-burdeos-terciopelo-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-10T15:46:30.446Z"
     }
   ]
 }
