@@ -633,7 +633,7 @@
         "/assets/img/uploads/vestido-burdeos-terciopelo-detalles.png",
         "/assets/img/uploads/vestido-burdeos-terciopelo-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-10T15:53:44.014Z"
+      "fecha_subida": "2026-12-10T16:02:59.743Z"
     },
     {
       "disponible": true,
@@ -650,7 +650,22 @@
         "/assets/img/uploads/blazer-color-champan-detras.png",
         "/assets/img/uploads/blazer-color-champan-talla.png"
       ],
-      "fecha_subida": "2026-12-10T15:53:44.014Z"
+      "fecha_subida": "2026-12-10T16:02:59.743Z"
+    },
+    {
+      "disponible": true,
+      "marca": "RALPH LAUREN COLLECTION",
+      "titulo": "Vestido terciopelo espalda descubierta",
+      "tipo": "Vestido",
+      "descripcion": "Elegante vestido largo de noche Ralph Lauren Collection, perteneciente a la exclusiva línea de etiqueta morada de la firma. Confeccionado en terciopelo negro con una delicada textura y un sutil brillo natural.\n\nPresenta una silueta estilizada de corte columna, escote pronunciado en V y finos tirantes que se cruzan sobre la espalda descubierta. Destaca su amplia banda de tejido satinado bajo el pecho, que realza la figura y crea un sofisticado contraste de texturas.\n\nDispone de abertura central trasera en el bajo para facilitar el movimiento, cierre mediante cremallera lateral discreta y forro interior negro.\n\nUna pieza de elegancia minimalista y atemporal, que refleja la esencia del lujo discreto característico de Ralph Lauren Collection. Ideal para eventos de noche, galas y ocasiones especiales.\n\n- Talla: 6 US (38 europea aproximadamente).\n- Color: negro.\n- Tejido: terciopelo combinado con tejido satinado.",
+      "imagenes": [
+        "/assets/img/uploads/vestido-negro-de-espalda-cruzada-delante.png",
+        "/assets/img/uploads/vestido-negro-de-espalda-cruzada-cerca.png",
+        "/assets/img/uploads/vestido-negro-de-espalda-cruzada-de-lado.png",
+        "/assets/img/uploads/vestido-negro-de-espalda-cruzada-detras.png",
+        "/assets/img/uploads/vestido-negro-de-espalda-cruzada-etiqueta.png"
+      ],
+      "fecha_subida": "2026-12-10T16:02:59.743Z"
     }
   ]
 }
