@@ -633,7 +633,24 @@
         "/assets/img/uploads/vestido-burdeos-terciopelo-detalles.png",
         "/assets/img/uploads/vestido-burdeos-terciopelo-etiqueta.png"
       ],
-      "fecha_subida": "2026-12-10T15:46:30.446Z"
+      "fecha_subida": "2026-12-10T15:53:44.014Z"
+    },
+    {
+      "disponible": true,
+      "tipo": "Chaqueta",
+      "marca": "ROCCOBAROCCO",
+      "titulo": "Blazer multiposición",
+      "descripcion": "Blazer vintage Roccobarocco Prêt-à-Porter multiposición, confeccionada en una exquisita mezcla de 65 % lana y 35 % seda. Tejido de acabado metalizado con estampado animal print abstracto en tonalidades dorado champán, plata y negro.\n\nDe corte alargado, ligeramente entallado y hombros estructurados, destaca por sus dos paneles de tejido fluido negro en el cuello, que permiten llevarla cruzada creando un elegante efecto camisa incorporada, anudada en la parte delantera o con caída libre a modo de pañuelo.\n\nCierre frontal mediante botón, bolsillos de ribete y forro interior negro. Una pieza de diseño italiano sofisticada, versátil y muy especial.\n\n- Talla: 44 italiana (40 española aprox.)\n- Composición: 65 % lana y 35 % seda.\n- Fabricada en Italia.",
+      "imagenes": [
+        "/assets/img/uploads/blazer-color-champan-delante.png",
+        "/assets/img/uploads/blazer-color-champan-cerca.png",
+        "/assets/img/uploads/blazer-color-champan-nudo.png",
+        "/assets/img/uploads/blazer-color-champan-detalles.png",
+        "/assets/img/uploads/blazer-color-champan-efecto.png",
+        "/assets/img/uploads/blazer-color-champan-detras.png",
+        "/assets/img/uploads/blazer-color-champan-talla.png"
+      ],
+      "fecha_subida": "2026-12-10T15:53:44.014Z"
     }
   ]
 }
