@@ -707,6 +707,25 @@
         "/assets/img/uploads/vestido-transparencias-y-bordados-dorados-cerca-detras.png"
       ],
       "fecha_subida": "2026-12-11T13:26:37.783Z"
+    },
+    {
+      "disponible": true,
+      "fecha_subida": "2026-12-11T13:47:45.143Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Chaqueta bordados",
+      "marca": "",
+      "tipo": "Chaqueta",
+      "descripcion": "Espectacular chaqueta vintage confeccionada sobre una base de tejido satinado en tono champán, cubierta por un elaborado bordado de motivos paisley y arabescos de inspiración barroca.\n\nSu diseño combina pequeñas cuentas, abalorios tubulares, lentejuelas y aplicaciones de pedrería en tonos dorados, cobrizos, bronce, rosa empolvado y plateados, con detalles iridiscentes que reflejan diferentes tonalidades según la incidencia de la luz. La riqueza ornamental se extiende por toda la superficie de la prenda, incluyendo el delantero, la espalda y las mangas.\n\nPresenta un cuello redondo sin solapas, hombros estructurados, mangas largas y una silueta ligeramente entallada que se amplía de forma sutil hacia la cadera. El cierre delantero mediante botones a presión permite llevarla tanto abierta como cerrada.\n\nEl contorno del cuello, los puños, el bajo y la abertura delantera están rematados con pequeñas cuentas metalizadas. Incorpora un forro interior satinado en tono champán.\n\nUna auténtica chaqueta joya de estética maximalista, que evoca el glamour de los años ochenta. Una pieza con gran personalidad, ideal para ocasiones especiales o para elevar un estilismo sencillo con pantalones negros, prendas de terciopelo o incluso vaqueros.\n\n- Talla: M.\n- Color: champán, dorado, cobre, bronce y reflejos multicolores.\n- Tejido: base de acabado satinado.\n- Decoración: bordados de lentejuelas, abalorios y pedrería.\n- Cierre: botones a presión.\n- Interior: forro satinado.",
+      "imagenes": [
+        "/assets/img/uploads/chaqueta-bordados-naranja-delante.png",
+        "/assets/img/uploads/chaqueta-bordados-naranja-botones.png",
+        "/assets/img/uploads/chaqueta-bordados-naranja-por-el-otro-lado.png",
+        "/assets/img/uploads/chaqueta-bordados-naranja-detras.png",
+        "/assets/img/uploads/chaqueta-bordados-naranja-cerca.png"
+      ],
+      "fecha_subida": "2026-12-11T13:47:45.143Z"
     }
   ]
 }
