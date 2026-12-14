@@ -765,7 +765,7 @@
         "/assets/img/uploads/conjunto-vestido-azul-etiqueta-vestido.jpg"
       ],
       "tipo": "Conjunto",
-      "fecha_subida": "2026-12-14T15:23:04.894Z"
+      "fecha_subida": "2026-12-14T17:46:43.364Z"
     },
     {
       "disponible": true,
@@ -783,7 +783,25 @@
         "/assets/img/uploads/traje-letejuelas-azules-etiqueta.png"
       ],
       "enlace_compra": "https://www.vinted.es/items/11215053033-vestido-azul-con-chaqueta",
-      "fecha_subida": "2026-12-14T15:23:04.894Z"
+      "fecha_subida": "2026-12-14T17:46:43.364Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Vestido de lentejuelas florales bordadas a mano",
+      "tipo": "Vestido",
+      "descripcion": "Exquisito vestido de la firma Jan Taminiau, confeccionado sobre una delicada base de tul en color burdeos y decorado con un elaborado bordado de lentejuelas realizado a mano. Su diseño floral combina tonalidades verde esmeralda, azul noche, rosa empolvado y reflejos nacarados e irisados que aportan luminosidad, textura y profundidad a la pieza.\n\nDe silueta recta y ligeramente evasé, presenta escote redondo, diseño sin mangas y delicados ribetes en color burdeos. La espalda incorpora una elegante abertura vertical con cierre de botón, mientras que la cremallera lateral facilita su colocación.\n\nCuenta con un forro interior de acabado satinado en tono burdeos, ligeramente más corto que el tejido exterior, creando un sutil efecto de transparencia en el bajo del vestido.\n\nEl minucioso trabajo artesanal de sus lentejuelas bordadas a mano convierte esta pieza en un diseño especialmente exclusivo y sofisticado, en el que destaca la riqueza de los detalles y la calidad de sus acabados.\n\nUna pieza de diseñador con gran personalidad, ideal para bodas, cócteles, celebraciones y ocasiones especiales.\n\n- Firma: Jan Taminiau.\n- Talla: 1, según etiqueta original.\n- Composición: nailon y acetato.\n- Lentejuelas bordadas a mano.\n- Confeccionado en España.",
+      "enlace_compra": "https://www.vinted.es/items/11215928965-vestido-de-lentejuelas-florales-bordadas-a-mano",
+      "marca": "JANTAMINIAU",
+      "imagenes": [
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-delante.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-cerca.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-de-lado.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-atras.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-etiqueta.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-materiales.png",
+        "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-material.png"
+      ],
+      "fecha_subida": "2026-12-14T17:46:43.364Z"
     }
   ]
 }
