@@ -706,11 +706,25 @@
         "/assets/img/uploads/vestido-transparencias-y-bordados-dorados-detras.png",
         "/assets/img/uploads/vestido-transparencias-y-bordados-dorados-cerca-detras.png"
       ],
-      "fecha_subida": "2026-12-11T13:26:37.783Z"
+      "fecha_subida": "2026-12-11T13:26:37.783Z",
+      "enlace_compra": "https://www.vinted.es/items/11211065655-vestido-semitransparente-bordados"
     },
     {
       "disponible": true,
-      "fecha_subida": "2026-12-11T13:47:45.143Z"
+      "fecha_subida": "2026-12-11T13:47:45.143Z",
+      "tipo": "Chaqueta",
+      "titulo": "Chaqueta de tweed con lentejuelas doradas",
+      "marca": "ZARA",
+      "descripcion": "Chaqueta de corte recto confeccionada en tejido de efecto tweed en tonos negro, crudo y dorado, decorada con lentejuelas de diferentes tamaños que crean un sofisticado contraste de texturas y reflejos metálicos.\n\nPresenta cuello redondo sin solapas, hombros estructurados, manga larga y diseño abierto en la parte delantera. Los bordes del cuello, los puños y el bajo incorporan un acabado desflecado que aporta carácter y personalidad a la prenda. Cuenta con forro interior negro.\n\nUna pieza sofisticada y versátil, ideal tanto para ocasiones especiales como para elevar un estilismo más informal.\n\n- Marca: Zara Woman.\n- Talla: S.\n- Color: dorado, negro y crudo.\n",
+      "imagenes": [
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-delante-.png",
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-cercca.png",
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-de-lado.png",
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-detras.png",
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-cerca.png",
+        "/assets/img/uploads/chaqueta-de-tweed-con-lentejuelas-doradas-etiqueta.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11210991640-chaqueta-de-tweed-con-lentejuelas-doradas"
     },
     {
       "disponible": true,
@@ -725,7 +739,8 @@
         "/assets/img/uploads/chaqueta-bordados-naranja-detras.png",
         "/assets/img/uploads/chaqueta-bordados-naranja-cerca.png"
       ],
-      "fecha_subida": "2026-12-11T13:47:45.143Z"
+      "fecha_subida": "2026-12-11T13:47:45.143Z",
+      "enlace_compra": "https://www.vinted.es/items/11211022089-chaqueta-bordados-naranja"
     }
   ]
 }
