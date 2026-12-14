@@ -764,7 +764,26 @@
         "/assets/img/uploads/conjunto-vestido-azul-vestido-detras.png",
         "/assets/img/uploads/conjunto-vestido-azul-etiqueta-vestido.jpg"
       ],
-      "fecha_subida": "2026-12-14T15:16:11.066Z"
+      "tipo": "Conjunto",
+      "fecha_subida": "2026-12-14T15:23:04.894Z"
+    },
+    {
+      "disponible": true,
+      "marca": "JANTAMINIAU",
+      "titulo": "Traje bordados y lentejuelas",
+      "tipo": "Conjunto",
+      "descripcion": "Exclusivo conjunto de la firma JANTAMINIAU, compuesto por un cuerpo corto y una falda a juego, confeccionados en tejido de encaje con elaborados bordados florales en tonos azul marino y negro, enriquecidos con pequeñas lentejuelas que aportan luminosidad, textura y profundidad.\n\nLa parte superior presenta una silueta entallada, cuello alto, mangas largas ligeramente semitransparentes y hombros marcados y estructurados que aportan un carácter arquitectónico al diseño. Cuenta con cierre mediante cremallera central en la espalda.\n\nLa falda, de tiro alto y corte lápiz, presenta una cintura definida mediante una cinturilla ancha y cierre de cremallera trasera. Su diseño estiliza la figura y mantiene la continuidad del bordado floral de la parte superior.\n\nAmbas piezas cuentan con forro interior negro y pueden llevarse juntas o por separado. Un conjunto sofisticado, de marcada estética de diseñador, ideal para bodas, galas y ocasiones especiales.\n\n- Diseñador: JANTAMINIAU.\n- Talla: S.\n- Color: azul marino y negro.\n- Tejido: encaje bordado con aplicaciones de lentejuelas.\n- Cierre: cremalleras traseras.\n",
+      "imagenes": [
+        "/assets/img/uploads/traje-letejuelas-azules-delante.png",
+        "/assets/img/uploads/traje-letejuelas-azules-detras.png",
+        "/assets/img/uploads/traje-letejuelas-azules-chaqueta-delante.png",
+        "/assets/img/uploads/traje-letejuelas-azules-chauqeta-detras.png",
+        "/assets/img/uploads/traje-letejuelas-azules-falda-delante.png",
+        "/assets/img/uploads/traje-letejuelas-azules-falda-detras.png",
+        "/assets/img/uploads/traje-letejuelas-azules-etiqueta.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11215053033-vestido-azul-con-chaqueta",
+      "fecha_subida": "2026-12-14T15:23:04.894Z"
     }
   ]
 }
