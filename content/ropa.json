@@ -765,7 +765,7 @@
         "/assets/img/uploads/conjunto-vestido-azul-etiqueta-vestido.jpg"
       ],
       "tipo": "Conjunto",
-      "fecha_subida": "2026-12-14T17:46:43.364Z"
+      "fecha_subida": "2026-12-14T17:58:36.547Z"
     },
     {
       "disponible": true,
@@ -783,7 +783,7 @@
         "/assets/img/uploads/traje-letejuelas-azules-etiqueta.png"
       ],
       "enlace_compra": "https://www.vinted.es/items/11215053033-vestido-azul-con-chaqueta",
-      "fecha_subida": "2026-12-14T17:46:43.364Z"
+      "fecha_subida": "2026-12-14T17:58:36.547Z"
     },
     {
       "disponible": true,
@@ -801,7 +801,25 @@
         "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-materiales.png",
         "/assets/img/uploads/vestido-de-lentejuelas-florales-bordadas-a-mano-material.png"
       ],
-      "fecha_subida": "2026-12-14T17:46:43.364Z"
+      "fecha_subida": "2026-12-14T17:58:36.547Z"
+    },
+    {
+      "imagenes": [
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-delante.png",
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-delante-cerca.png",
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-detras.png",
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-detras-cerca.png",
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-etiqueta.png",
+        "/assets/img/uploads/vestido-largo-de-tul-negro-con-bordado-floral-composición.png"
+      ],
+      "precio": "",
+      "fecha_subida": "2026-12-14T17:58:36.547Z",
+      "descripcion": "Espectacular vestido de fiesta confeccionado en tul negro plisado, con una silueta elegante y femenina que combina un cuerpo entallado con una falda larga de caída fluida y delicado movimiento.\n\nLa parte superior presenta un sofisticado bordado de motivos florales y vegetales en hilos dorados, plateados y negros, enriquecido con pequeñas lentejuelas que aportan luminosidad y relieve. Los bordados se extienden de forma asimétrica desde el cuerpo hasta la cadera, creando una transición natural hacia la falda.\n\nSu diseño sin mangas incorpora un escote delantero tipo barco sobre tul semitransparente, con escote corazón interior y ribetes de acabado aterciopelado. La espalda destaca por su pronunciado escote en V, acompañado de delicadas transparencias y un cierre mediante pequeños botones forrados y cremallera.\n\nLa falda, confeccionada en capas de tul suave plisado, aporta ligereza, movimiento y una caída especialmente elegante.\n\nUna pieza sofisticada y atemporal, perfecta para bodas de noche, galas y celebraciones especiales.\n\n- Talla: 38.\n- Color: negro con bordados dorados y plateados.\n- Modelo: Tomi Black.\n- Estado: completamente nuevo, sin estrenar y con sus etiquetas originales.",
+      "disponible": true,
+      "tipo": "Vestido",
+      "titulo": "Vestido largo de tul negro con bordado floral",
+      "marca": "Pronovias",
+      "enlace_compra": "https://www.vinted.es/items/11216065013-vestido-largo-de-tul-negro-con-bordado-floral"
     }
   ]
 }
