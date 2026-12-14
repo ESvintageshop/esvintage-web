@@ -820,6 +820,20 @@
       "titulo": "Vestido largo de tul negro con bordado floral",
       "marca": "Pronovias",
       "enlace_compra": "https://www.vinted.es/items/11216065013-vestido-largo-de-tul-negro-con-bordado-floral"
+    },
+    {
+      "disponible": true,
+      "titulo": "Capa joya de tul negro con pedrería y flecos dorados",
+      "enlace_compra": "https://www.vinted.es/items/11216274494-capa-joya-de-tul-negro-con-pedreria-y-flecos-dorados",
+      "descripcion": "Exquisita capa de inspiración Art Déco, confeccionada sobre una delicada base de tul negro semitransparente y decorada con un elaborado bordado de pequeñas cuentas y canutillos en tono dorado envejecido.\n\nSu diseño combina motivos florales, vegetales y geométricos que recorren los hombros, el escote y la espalda. Presenta un cuello alto ornamentado con pedrería, cierre posterior mediante corchete y un delicado borde ondulado que realza la riqueza de sus acabados.\n\nDe todo su contorno nace una espectacular cascada de largos flecos de pedrería dorada, que aportan movimiento, luminosidad y sofisticación a cada paso. El contraste entre la transparencia del tul negro y los reflejos metalizados evoca la elegancia y el glamour de los años veinte.\n\nUna pieza joya con una personalidad extraordinaria, perfecta para transformar un vestido sencillo, complementar un conjunto de noche o elevar cualquier estilismo de fiesta.\n\nEstado de conservación: presenta la pérdida de algunas cuentas y flecos, pequeñas imperfecciones que apenas se aprecian a simple vista y que no alteran la estética general de la pieza.",
+      "imagenes": [
+        "/assets/img/uploads/capa-joya-de-tul-negro-con-pedrería-y-flecos-dorados-delante.png",
+        "/assets/img/uploads/capa-joya-de-tul-negro-con-pedrería-y-flecos-dorados-de-lado.png",
+        "/assets/img/uploads/capa-joya-de-tul-negro-con-pedrería-y-flecos-dorados-cerca.png",
+        "/assets/img/uploads/capa-joya-de-tul-negro-con-pedrería-y-flecos-dorados-detalles.png",
+        "/assets/img/uploads/capa-joya-de-tul-negro-con-pedrería-y-flecos-dorados-detras.png"
+      ],
+      "fecha_subida": "2026-12-14T18:13:19.236Z"
     }
   ]
 }
