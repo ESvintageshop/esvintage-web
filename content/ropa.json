@@ -746,6 +746,25 @@
       ],
       "fecha_subida": "2026-12-11T13:47:45.143Z",
       "enlace_compra": "https://www.vinted.es/items/11211022089-chaqueta-bordados-naranja"
+    },
+    {
+      "disponible": true,
+      "enlace_compra": "https://www.vinted.es/items/11215053033-vestido-azul-con-chaqueta",
+      "descripcion": "Elegante conjunto de IQ Collection compuesto por un vestido largo azul marino y una chaqueta corta decorada con lentejuelas, que combina la sencillez de líneas minimalistas con la sofisticación de los detalles ornamentales.\n\nEl vestido presenta un diseño sin mangas, escote redondo y silueta ligeramente entallada en la cintura, con una falda de corte recto y caída fluida. Incorpora cierre mediante cremallera invisible en la espalda y una abertura inferior trasera que facilita el movimiento.\n\nLa chaqueta, de corte corto, presenta cuello redondo, hombros estructurados, manga larga y cierre superior mediante corchete. Su tejido destaca por los motivos florales y ornamentales de inspiración barroca en tonos azul marino, azul grisáceo y crudo, decorados con pequeñas lentejuelas que aportan luminosidad y textura.\n\nUn conjunto sofisticado y atemporal, ideal para bodas, celebraciones y eventos especiales, con la versatilidad de poder combinar ambas prendas por separado.\n\n- Marca: IQ Collection.\n- Talla del vestido: L.\n- Talla de la chaqueta: M.\n- Color: azul marino, azul grisáceo y crudo.",
+      "titulo": "Vestido azul con chaqueta ",
+      "marca": "The IQ Collection",
+      "imagenes": [
+        "/assets/img/uploads/conjunto-vestido-azul-delante.png",
+        "/assets/img/uploads/conjunto-vestido-azul-detras.png",
+        "/assets/img/uploads/conjunto-vestido-azul-chaqueta-delante.png",
+        "/assets/img/uploads/conjunto-vestido-azul-chaqueta-detras.png",
+        "/assets/img/uploads/conjunto-vestido-azul-etiqueta-chaqueta.jpg",
+        "/assets/img/uploads/conjunto-vestido-azul-vestido-delante.png",
+        "/assets/img/uploads/conjunto-vestido-azul-vestido-cerca.png",
+        "/assets/img/uploads/conjunto-vestido-azul-vestido-detras.png",
+        "/assets/img/uploads/conjunto-vestido-azul-etiqueta-vestido.jpg"
+      ],
+      "fecha_subida": "2026-12-14T15:16:11.066Z"
     }
   ]
 }
