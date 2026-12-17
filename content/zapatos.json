@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T15:50:07.000Z"
+      "fecha_subida": "2026-12-17T15:54:01.056Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,23 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T15:50:07.000Z"
+      "fecha_subida": "2026-12-17T15:54:01.056Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Zapatos de salón metalizados de punta fina",
+      "marca": "Scandal",
+      "descripcion": "Elegantes zapatos de salón de la firma Scandal, en tono gris plomo metalizado con ligeros matices bronce. Su diseño combina un acabado granulado con detalles de efecto charol en la puntera y una banda transversal de inspiración mocasín.\n\nLa puntera afilada y el tacón medio aportan una silueta femenina y sofisticada. Una pieza vintage versátil y atemporal, ideal tanto para estilismos de diario como para ocasiones especiales.\n\n- Marca: Scandal.\n- Talla: 37.\n- Color: gris plomo metalizado.\n- Fabricados en España.\n- Estado: buen estado general, con señales de uso y pequeños desgastes visibles en los tacones y las suelas.",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-original.png",
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-arriba.png",
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-otro-lado.png",
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-atras.png",
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-de-lado.png",
+        "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
+      ],
+      "fecha_subida": "2026-12-17T15:54:01.056Z"
     }
   ]
 }
