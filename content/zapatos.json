@@ -13,7 +13,22 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T15:47:23.217Z"
+      "fecha_subida": "2026-12-17T15:50:07.000Z"
+    },
+    {
+      "disponible": true,
+      "marca": "Walter Steiger",
+      "titulo": "Botines de piel con tacón y plataforma",
+      "descripcion": "Elegantes botines Walter Steiger en tono marrón chocolate muy oscuro, casi negro. Su diseño combina una silueta estilizada con paneles elásticos en forma de V y pespuntes decorativos.\n\nPresentan tacón alto y fino, plataforma delantera y puntera redondeada. Una pieza sofisticada y atemporal, perfecta para combinar con vestidos, faldas midi o pantalones de corte recto.\n\n- Marca: Walter Steiger.\n- Talla: 36½.\n- Material: piel de acabado liso.\n- Fabricación: italiana, según el grabado de la suela.\n- Estado: buen estado general, con marcas de uso en las suelas, ligeros roces en las punteras y pliegues naturales de la piel",
+      "imagenes": [
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-original.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-delante.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-de-lado.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-detras.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
+        "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
+      ],
+      "fecha_subida": "2026-12-17T15:50:07.000Z"
     }
   ]
 }
