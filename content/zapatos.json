@@ -1,3 +1,19 @@
 {
-  "items": []
+  "items": [
+    {
+      "disponible": true,
+      "marca": "Christian Louboutin",
+      "titulo": "Zapatos peep toe de charol efecto carey",
+      "descripcion": "Zapatos de salón de Christian Louboutin, de silueta femenina y sofisticada, con acabado de charol efecto carey en tonos negros, marrones, ámbar y dorados.\n\nDiseño con puntera abierta, plataforma delantera y tacón alto de aguja que estiliza la figura. Interior en tono beige con firma dorada y característica suela roja.\n\nUna pieza especial y atemporal, ideal para eventos, ocasiones de noche o para elevar un estilismo más minimalista.\n\n- Marca indicada: Christian Louboutin.\n- Talla: 36½.\n- Fabricados en Italia, según el grabado de la suela.\n- Suela de cuero.\n- Estado: buen estado general, con señales de uso visibles en las suelas y ligeras marcas en el interior.\n",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-original.jpg",
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-arriba.jpg",
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-apoyados.jpg",
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de.-atras.jpg",
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
+        "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
+      ],
+      "fecha_subida": "2026-12-17T15:47:23.217Z"
+    }
+  ]
 }
