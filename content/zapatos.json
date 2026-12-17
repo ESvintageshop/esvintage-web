@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,7 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -44,7 +44,7 @@
         "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -59,7 +59,7 @@
         "/assets/img/uploads/botin-marron-de-lado-arriba.jpg",
         "/assets/img/uploads/botin-marron-de-lado-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -73,7 +73,7 @@
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-color.png",
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -87,7 +87,7 @@
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-detras.png",
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -101,7 +101,7 @@
         "/assets/img/uploads/zapatos-leopardo-original.png",
         "/assets/img/uploads/zapatos-leopardo-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -116,7 +116,7 @@
         "/assets/img/uploads/zapatos-hebilla-joya-detalles.png",
         "/assets/img/uploads/zapatos-hebilla-joya-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     },
     {
       "disponible": true,
@@ -129,7 +129,22 @@
         "/assets/img/uploads/zapatos-ysl-negros-de-charol-de-lado.png",
         "/assets/img/uploads/zapatos-ysl-negros-de-plataforma-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:21:01.565Z"
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Botines de ante marrón con flecos",
+      "marca": "Ursula Mascaró",
+      "descripcion": "Botines de Úrsula Mascaró de estilo boho chic, confeccionados en ante marrón con un elegante diseño de puntera afilada y tacón alto de aguja. Destacan sus flecos laterales en cascada, que aportan movimiento y personalidad.\n\nIncorporan cierre mediante cremallera lateral, forro interior fucsia y suelas a juego. Una pieza ideal para combinar con vestidos, vaqueros y estilismos de inspiración western.\n\n- Marca: Úrsula Mascaró.\n- Talla: 37,5.\n- Color: Marrón.\n- Material exterior: Ante.\n- Fabricación: España.\n- Estado: Segunda mano, con marcas de uso en el ante y desgaste visible en las suelas.",
+      "imagenes": [
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-de-lado.png",
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-arriba.png",
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-delante-.png",
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-interior.png",
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-detras.png",
+        "/assets/img/uploads/botines-de-ante-marrón-con-flecos-.png"
+      ],
+      "fecha_subida": "2026-12-17T16:24:00.854Z"
     }
   ]
 }
