@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,7 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     },
     {
       "disponible": true,
@@ -44,7 +44,7 @@
         "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     },
     {
       "disponible": true,
@@ -59,7 +59,7 @@
         "/assets/img/uploads/botin-marron-de-lado-arriba.jpg",
         "/assets/img/uploads/botin-marron-de-lado-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     },
     {
       "disponible": true,
@@ -73,7 +73,7 @@
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-color.png",
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     },
     {
       "disponible": true,
@@ -87,7 +87,21 @@
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-detras.png",
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:10:05.068Z"
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Zapatos de tacón con estampado leopardo",
+      "marca": "Aquazzura Firenze",
+      "descripcion": "Espectaculares zapatos de Aquazzura con estampado animal print en tonos camel y marrón oscuro, confeccionados con un acabado de pelo corto.\n\nSu diseño combina una puntera afilada, aberturas laterales, tiras cruzadas sobre el empeine y cierre mediante cordones negros con terminaciones metálicas. El tacón fino revestido del mismo estampado aporta elegancia y personalidad.\n\nUna pieza sofisticada, ideal para elevar cualquier estilismo y convertirse en la protagonista del look.\n\n- Marca: Aquazzura Firenze.\n- Talla: 36,5.\n- Color: Camel y marrón oscuro.\n- Suela: Cuero con emblema dorado en forma de piña.\n- Fabricación: Italia, según el grabado de la suela.\n- Estado: Segunda mano, con desgaste visible en las suelas y las tapas de los tacones.",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-leopardo-arriba.png",
+        "/assets/img/uploads/zapatos-leopardo-de-lado.png",
+        "/assets/img/uploads/zapatos-leopardo-atras.png",
+        "/assets/img/uploads/zapatos-leopardo-original.png",
+        "/assets/img/uploads/zapatos-leopardo-suela.png"
+      ],
+      "fecha_subida": "2026-12-17T16:12:48.015Z"
     }
   ]
 }
