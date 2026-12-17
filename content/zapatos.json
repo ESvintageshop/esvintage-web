@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:00:26.354Z"
+      "fecha_subida": "2026-12-17T16:04:26.594Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,7 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:00:26.354Z"
+      "fecha_subida": "2026-12-17T16:04:26.594Z"
     },
     {
       "disponible": true,
@@ -44,7 +44,7 @@
         "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:00:26.354Z"
+      "fecha_subida": "2026-12-17T16:04:26.594Z"
     },
     {
       "disponible": true,
@@ -59,7 +59,21 @@
         "/assets/img/uploads/botin-marron-de-lado-arriba.jpg",
         "/assets/img/uploads/botin-marron-de-lado-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:00:26.354Z"
+      "fecha_subida": "2026-12-17T16:04:26.594Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Zapatos de salón vintage de charol metalizado",
+      "marca": "Prada",
+      "descripcion": "Elegantes zapatos de salón Prada en tono marrón oscuro, casi negro, con sutiles matices metalizados y acabado en charol. Su diseño de puntera afilada, escote clásico y tacón fino estiliza la silueta, aportando un aire sofisticado y atemporal.\n\nInterior en tono crema con el logotipo de la firma en dorado. Una pieza versátil y especial, ideal tanto para estilismos de noche como para ocasiones formales.\n\n- Marca: Prada.\n- Talla: 36.\n- Color: Marrón oscuro metalizado.\n- Acabado: Charol.\n- Fabricación: Italia, según el grabado de la suela.\n- Estado: Vintage, con señales de uso visibles en las suelas, el interior y las tapas de los tacones.",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-original.png",
+        "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-arriba.png",
+        "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-de-lado.png",
+        "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-color.png",
+        "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-suela.png"
+      ],
+      "fecha_subida": "2026-12-17T16:04:26.594Z"
     }
   ]
 }
