@@ -1,6 +1,7 @@
 const CATEGORIES = [
   { key: "ropa", label: "Ropa", file: "content/ropa.json" },
-  { key: "accesorios", label: "Accesorios", file: "content/accesorios.json" },
+  { key: "bolsos", label: "Bolsos", file: "content/bolsos.json" },
+  { key: "zapatos", label: "Zapatos", file: "content/zapatos.json" },
   { key: "libros", label: "Libros", file: "content/libros.json" },
 ];
 
