@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,7 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -44,7 +44,7 @@
         "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -59,7 +59,7 @@
         "/assets/img/uploads/botin-marron-de-lado-arriba.jpg",
         "/assets/img/uploads/botin-marron-de-lado-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -73,7 +73,7 @@
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-color.png",
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -87,7 +87,7 @@
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-detras.png",
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -101,7 +101,7 @@
         "/assets/img/uploads/zapatos-leopardo-original.png",
         "/assets/img/uploads/zapatos-leopardo-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -116,7 +116,7 @@
         "/assets/img/uploads/zapatos-hebilla-joya-detalles.png",
         "/assets/img/uploads/zapatos-hebilla-joya-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -129,7 +129,7 @@
         "/assets/img/uploads/zapatos-ysl-negros-de-charol-de-lado.png",
         "/assets/img/uploads/zapatos-ysl-negros-de-plataforma-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     },
     {
       "disponible": true,
@@ -144,7 +144,22 @@
         "/assets/img/uploads/botines-de-ante-marrón-con-flecos-detras.png",
         "/assets/img/uploads/botines-de-ante-marrón-con-flecos-.png"
       ],
-      "fecha_subida": "2026-12-17T16:24:00.854Z"
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Zapatos de salón negros de ante con plataforma",
+      "marca": "Walter Steiger",
+      "descripcion": "Elegantes zapatos de salón de Walter Steiger en ante negro, con puntera almendrada, plataforma delantera discreta y tacón alto estilizado revestido en el mismo material.\n\nUn diseño sofisticado y atemporal, de estética minimalista, ideal tanto para ocasiones especiales como para looks de noche. Interior negro con la firma de la marca en rojo y suela de cuero.\n\n- Marca: Walter Steiger.\n- Talla: 36,5.\n- Color: negro.\n- Material exterior: ante.\n- Fabricación artesanal en Italia.\n- Estado: vintage, con señales de uso visibles en las suelas y ligeras marcas en el ante.",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-ante-negros-original.png",
+        "/assets/img/uploads/zapatos-ante-negros-arriba.png",
+        "/assets/img/uploads/zapatos-ante-negros-de-lado.png",
+        "/assets/img/uploads/zapatos-ante-negros-detras.png",
+        "/assets/img/uploads/zapatos-annte-negros-de-lado.png",
+        "/assets/img/uploads/zapatos-ante-negros-suela-.png"
+      ],
+      "fecha_subida": "2026-12-17T16:27:45.369Z"
     }
   ]
 }
