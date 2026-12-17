@@ -13,7 +13,7 @@
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-de-lado.jpg",
         "/assets/img/uploads/zapatos-peep-toe-de-charol-efecto-carey-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -28,7 +28,7 @@
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-arriba.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -44,7 +44,7 @@
         "/assets/img/uploads/zapatos-de-salón-metalizados-de-punta-fina-suela.png",
         "/assets/img/uploads/botines-negros-de-tacón-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -59,7 +59,7 @@
         "/assets/img/uploads/botin-marron-de-lado-arriba.jpg",
         "/assets/img/uploads/botin-marron-de-lado-suela.jpg"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -73,7 +73,7 @@
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-color.png",
         "/assets/img/uploads/zapatos-de-salón-vintage-de-charol-metalizado-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -87,7 +87,7 @@
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-detras.png",
         "/assets/img/uploads/botín-negro-de-ante-ralph-lauren-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -101,7 +101,7 @@
         "/assets/img/uploads/zapatos-leopardo-original.png",
         "/assets/img/uploads/zapatos-leopardo-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     },
     {
       "disponible": true,
@@ -116,7 +116,20 @@
         "/assets/img/uploads/zapatos-hebilla-joya-detalles.png",
         "/assets/img/uploads/zapatos-hebilla-joya-suela.png"
       ],
-      "fecha_subida": "2026-12-17T16:15:33.416Z"
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Zapatos de salón de charol negro",
+      "marca": "Yves Saint Laurent",
+      "descripcion": "Elegantes zapatos de salón de Yves Saint Laurent, con un sofisticado acabado en charol negro, puntera afilada, plataforma delantera y tacón alto de aguja.\n\nSu diseño clásico y estilizado se complementa con un interior en tono beige y el icónico monograma YSL dorado. Una pieza atemporal, ideal para ocasiones especiales y estilismos de noche.\n\n- Marca: Yves Saint Laurent.\n- Talla: 37.\n- Color: Negro.\n- Acabado: Charol.\n- Suela: Cuero.\n- Fabricación: Italia.\n- Estado: Vintage, con desgaste visible en las suelas y pequeñas marcas de uso en el exterior.",
+      "imagenes": [
+        "/assets/img/uploads/zapatos-ysl-negros-de-charol-original.png",
+        "/assets/img/uploads/salones-ysl-negros-de-charol-arriba.png",
+        "/assets/img/uploads/zapatos-ysl-negros-de-charol-de-lado.png",
+        "/assets/img/uploads/zapatos-ysl-negros-de-plataforma-suela.png"
+      ],
+      "fecha_subida": "2026-12-17T16:21:01.565Z"
     }
   ]
 }
