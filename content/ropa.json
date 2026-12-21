@@ -848,6 +848,24 @@
         "/assets/img/uploads/capa-joya-de-pedrería-plateada-y-dorada-con-flecos-detalles.png"
       ],
       "fecha_subida": "2026-12-14T18:41:22.636Z"
+    },
+    {
+      "disponible": true,
+      "titulo": "Blusa de seda tornasolada con espalda cruzada",
+      "tipo": "Blusa",
+      "descripcion": "Blusa confeccionada en 100 % seda, en tonos malva y rosa empolvado con matices azulados que crean un delicado efecto tornasolado.\n\nPresenta escote barco, mangas largas semitransparentes con puños fruncidos y un fajín anudado a la cintura del mismo tejido. Destaca su original espalda cruzada y drapeada, con una abertura central que aporta un toque sofisticado.\n\nUna pieza especial, ligera y elegante, ideal para ocasiones especiales o para combinar con un pantalón de sastrería.\n\n- Firma: CH Carolina Herrera.\n- Talla: 38.\n- Composición: 100 % seda.",
+      "marca": "Carolina Herrera",
+      "imagenes": [
+        "/assets/img/uploads/blusa_seda_delante.jpg",
+        "/assets/img/uploads/blusa_seda_lateral.jpg",
+        "/assets/img/uploads/blusa_seda_espalda.jpg",
+        "/assets/img/uploads/blusa_seda_espalda_lateral.jpg",
+        "/assets/img/uploads/blusa_seda_frontal_lateral.jpg",
+        "/assets/img/uploads/blusa_seda_etiqueta_marca.jpg",
+        "/assets/img/uploads/blusa_seda_etiqueta_fabricante.jpg",
+        "/assets/img/uploads/blusa_seda_etiqueta_composicion.jpg"
+      ],
+      "fecha_subida": "2026-12-21T13:11:21.220Z"
     }
   ]
 }
