@@ -866,7 +866,7 @@
         "/assets/img/uploads/blusa_seda_etiqueta_composicion.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287441380-blusa-de-seda-tornasolada-con-espalda-cruzada",
-      "fecha_subida": "2026-12-21T16:16:18.416Z"
+      "fecha_subida": "2026-12-21T16:23:51.900Z"
     },
     {
       "disponible": true,
@@ -882,7 +882,7 @@
         "/assets/img/uploads/body_negro_marca.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287461662-body-negro-de-escote-cuadrado",
-      "fecha_subida": "2026-12-21T16:16:18.416Z"
+      "fecha_subida": "2026-12-21T16:23:51.901Z"
     },
     {
       "disponible": true,
@@ -901,7 +901,7 @@
         "/assets/img/uploads/conjunto-de-dos-piezas-de-jacquard-metalizado-cierre.png"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287639443-conjunto-de-dos-piezas-de-jacquard-metalizado",
-      "fecha_subida": "2026-12-21T16:16:18.416Z"
+      "fecha_subida": "2026-12-21T16:23:51.901Z"
     },
     {
       "disponible": true,
@@ -920,7 +920,26 @@
         "/assets/img/uploads/conjunto-fucsia-etiqueta.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287719066-conjunto-de-chaqueta-y-falda-en-jacquard-de-seda-fucsia",
-      "fecha_subida": "2026-12-21T16:16:18.416Z"
+      "fecha_subida": "2026-12-21T16:23:51.901Z"
+    },
+    {
+      "disponible": true,
+      "marca": "Botondi Milano",
+      "titulo": "Conjunto vintage de chaqueta y falda en jacquard floral",
+      "tipo": "Conjunto",
+      "descripcion": "Elegante conjunto de dos piezas de Botondi Milano, confeccionado en una mezcla de seda y acetato, con motivos florales de gran tamaño en tonos negro y azul petróleo grisáceo, y un delicado acabado satinado.\n\nLa chaqueta presenta una silueta entallada, cuello con solapas, mangas largas con puños abiertos y cierre frontal mediante dos botones joya de pedrería. Destaca su original detalle escultórico de tejido plegado sobre uno de los hombros.\n\nLa falda de corte recto y largo midi incorpora una cinturilla ancha, un ligero fruncido y cierre mediante cremallera trasera.\n\nUna pieza vintage sofisticada y con personalidad, ideal para ceremonias, eventos especiales o para combinar ambas prendas por separado.\n\n- Marca: Botondi Milano.\n- Talla: 44 italiana (aproximadamente 40 española).\n- Composición: 73 % acetato y 27 % seda.\n- Fabricado en Italia.\n- Forro interior en tono azul grisáceo.",
+      "imagenes": [
+        "/assets/img/uploads/conjunto-satinado-delante.jpg",
+        "/assets/img/uploads/conjunto-satinado-cerca-chaqueta.jpg",
+        "/assets/img/uploads/conjunto-satinado-de-lado.jpg",
+        "/assets/img/uploads/conjunto-satinado-detalles-hombro.jpg",
+        "/assets/img/uploads/conjunto-satinado-chaqueta-detras.jpg",
+        "/assets/img/uploads/conjunto-satinado-falda-delante.jpg",
+        "/assets/img/uploads/conjunto-satinado-falda-detras.jpg",
+        "/assets/img/uploads/conjunto-satinado-etiqueta.jpg"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11287776871-conjunto-vintage-de-chaqueta-y-falda-en-jacquard-floral",
+      "fecha_subida": "2026-12-21T16:23:51.901Z"
     }
   ]
 }
