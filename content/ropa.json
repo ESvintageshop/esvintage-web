@@ -866,7 +866,23 @@
         "/assets/img/uploads/blusa_seda_etiqueta_composicion.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287441380-blusa-de-seda-tornasolada-con-espalda-cruzada",
-      "fecha_subida": "2026-12-21T15:47:08.561Z"
+      "fecha_subida": "2026-12-21T15:49:43.378Z"
+    },
+    {
+      "disponible": true,
+      "descripcion": "Body negro de silueta ajustada y diseño minimalista, confeccionado en un tejido fino y elástico de cupro, de tacto suave y con una ligera transparencia.\n\nPresenta un escote cuadrado amplio, mangas largas ligeramente acampanadas en los puños, espalda cerrada y cierre inferior mediante broche a presión.\n\nUna pieza sofisticada y atemporal, perfecta para combinar con pantalones de sastrería, faldas o vaqueros de tiro alto.\n\n- Marca: Donna Karan Collection.\n- Talla: M.\n- Composición: 83 % cupro y 17 % elastano.\n- Color: negro.",
+      "tipo": "Blusa",
+      "marca": "Donna Karan Collection",
+      "titulo": "Body negro de escote cuadrado",
+      "imagenes": [
+        "/assets/img/uploads/body_negro_delante.jpg",
+        "/assets/img/uploads/body_negro_frontal_lateral.jpg",
+        "/assets/img/uploads/body_negro_espalda.jpg",
+        "/assets/img/uploads/body_negro_cierre.jpg",
+        "/assets/img/uploads/body_negro_marca.jpg"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11287461662-body-negro-de-escote-cuadrado",
+      "fecha_subida": "2026-12-21T15:49:43.378Z"
     }
   ]
 }
