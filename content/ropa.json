@@ -866,7 +866,7 @@
         "/assets/img/uploads/blusa_seda_etiqueta_composicion.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287441380-blusa-de-seda-tornasolada-con-espalda-cruzada",
-      "fecha_subida": "2026-12-21T16:06:14.851Z"
+      "fecha_subida": "2026-12-21T16:16:18.416Z"
     },
     {
       "disponible": true,
@@ -882,7 +882,7 @@
         "/assets/img/uploads/body_negro_marca.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287461662-body-negro-de-escote-cuadrado",
-      "fecha_subida": "2026-12-21T16:06:14.851Z"
+      "fecha_subida": "2026-12-21T16:16:18.416Z"
     },
     {
       "disponible": true,
@@ -901,7 +901,26 @@
         "/assets/img/uploads/conjunto-de-dos-piezas-de-jacquard-metalizado-cierre.png"
       ],
       "enlace_compra": "https://www.vinted.es/items/11287639443-conjunto-de-dos-piezas-de-jacquard-metalizado",
-      "fecha_subida": "2026-12-21T16:06:14.851Z"
+      "fecha_subida": "2026-12-21T16:16:18.416Z"
+    },
+    {
+      "disponible": true,
+      "tipo": "Conjunto",
+      "titulo": "Conjunto de chaqueta y falda en jacquard de seda fucsia",
+      "marca": "Rena Lange",
+      "descripcion": "Elegante conjunto vintage de dos piezas de Rena Lange, confeccionado en un exquisito tejido jacquard de seda y lana en color fucsia intenso, con motivos circulares en relieve.\n\nLa chaqueta presenta un corte entallado, escote cruzado con solapas, detalle plisado en la cintura y mangas largas rematadas con puños vueltos. La falda de corte recto cuenta con cierre de cremallera y una pequeña abertura posterior.\n\nUna pieza sofisticada y con personalidad, ideal para bodas, celebraciones y ocasiones especiales. Ambas prendas pueden combinarse también por separado.\n\n- Marca: Rena Lange.\n- Talla según etiqueta: 40 alemana / 42 francesa.\n- Composición: 68 % seda y 32 % lana.\n- Forro: 100 % cupro.\n- Color: fucsia.",
+      "imagenes": [
+        "/assets/img/uploads/conjunto-fucsia-delante.png",
+        "/assets/img/uploads/conjunto-fucsia-detras.png",
+        "/assets/img/uploads/conjunto-fucsia-chaqueta-delante.png",
+        "/assets/img/uploads/conjunto-fucsia-de-lado.png",
+        "/assets/img/uploads/conjunto-fucsia-de-lado-detras.png",
+        "/assets/img/uploads/conjunto-fucsia-falda-delante.png",
+        "/assets/img/uploads/conjunto-fucsia-falda-detras.png",
+        "/assets/img/uploads/conjunto-fucsia-etiqueta.jpg"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11287719066-conjunto-de-chaqueta-y-falda-en-jacquard-de-seda-fucsia",
+      "fecha_subida": "2026-12-21T16:16:18.416Z"
     }
   ]
 }
