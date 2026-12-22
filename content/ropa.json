@@ -26,7 +26,7 @@
       "precio": "",
       "fecha_subida": "2026-11-29T17:46:11.431Z",
       "descripcion": "Chaqueta de la marca Rock & Sugar Clothing, talla M, con un diseño inspirado en las icónicas chaquetas de Chanel, pero con un toque moderno, atrevido y desenfadado.\n\nConfeccionada en tejido de tweed negro con hilos blancos y detalles ligeramente brillantes. Presenta un corte entallado y ligeramente cropped, solapas clásicas, manga larga y cierre cruzado con cuatro botones decorativos de contorno dorado.\n\nLo más especial de esta pieza son sus detalles gráficos, que contrastan con su estilo clásico: un gran número 5 en la espalda acompañado de la frase «Je ne parle pas» y letras estampadas en los puños que aportan un aire original e irreverente.\n\nUna pieza especial, perfecta para combinar con vaqueros, faldas o pantalones de vestir.\n\nMedidas aproximadas (en plano):\n- Largo: 50 cm\n- Ancho: 45 cm\n- Largo de manga: 60 cm\n- Hombro a hombro: 40 cm\n\n",
-      "disponible": true,
+      "disponible": false,
       "tipo": "Chaqueta",
       "titulo": "Chaqueta Tweed - Chanel Inspired",
       "marca": "Rock & Sugar",
@@ -219,7 +219,7 @@
       "enlace_compra": "https://www.vinted.es/items/11070355751-chaqueta-brillos-plateada"
     },
     {
-      "disponible": true,
+      "disponible": false,
       "marca": "ZARA",
       "titulo": "Blazer de lentejuelas",
       "tipo": "Chaqueta",
@@ -251,7 +251,7 @@
       "enlace_compra": "https://www.vinted.es/items/11070432723-vestido-lentejuelas-negro"
     },
     {
-      "disponible": true,
+      "disponible": false,
       "titulo": "Blazer Semitransparente Lentejuelas",
       "marca": "Emporio Armani",
       "tipo": "Chaqueta",
@@ -885,7 +885,7 @@
       "fecha_subida": "2026-12-21T16:23:51.901Z"
     },
     {
-      "disponible": true,
+      "disponible": false,
       "titulo": "Conjunto de dos piezas de jacquard metalizado",
       "marca": "Pietra",
       "tipo": "Conjunto",
