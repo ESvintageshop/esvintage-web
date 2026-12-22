@@ -958,7 +958,22 @@
         "/assets/img/uploads/08_bottega_violeta_talla_composicion.jpg"
       ],
       "enlace_compra": "https://www.vinted.es/items/11293424451-vestido-midi-violeta-de-lana",
-      "fecha_subida": "2026-12-22T09:39:15.916Z"
+      "fecha_subida": "2026-12-22T09:39:15.916Z",
+      "tipo": "Vestido"
+    },
+    {
+      "disponible": true,
+      "marca": "rosa clará",
+      "titulo": "Mono negro palazzo con pedrería",
+      "tipo": "Mono",
+      "descripcion": "Elegante mono largo de fiesta de Rosa Clará, en color negro. Su diseño sin mangas, con escote redondo y tirantes anchos, destaca por un delicado bordado de pequeñas cuentas negras que cubre todo el delantero y bordea el escote de la espalda.\n\nEl pantalón de corte palazzo, confeccionado en un tejido ligero y de caída fluida, aporta movimiento y sofisticación a la prenda.\n\nUna pieza atemporal y elegante, ideal para bodas, cócteles y eventos especiales.\n\n- Marca: Rosa Clará.\n- Color: Negro.",
+      "imagenes": [
+        "/assets/img/uploads/mono-negro-palazzo-con-pedrería-delante.png",
+        "/assets/img/uploads/mono-negro-palazzo-con-pedrería-detalles.png",
+        "/assets/img/uploads/mono-negro-palazzo-con-pedrería-detras.png"
+      ],
+      "enlace_compra": "https://www.vinted.es/items/11294144088-mono-negro-palazzo-con-pedreria",
+      "fecha_subida": "2026-12-22T11:48:04.692Z"
     }
   ]
 }
